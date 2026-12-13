@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 24" width="48" height="24">
+  <title>Bat</title>
+  <!-- Flying bat (Halloween). Translucent membrane with finger bones, furred body,
+       pointed ears and a cool lavender rim light so it reads on the dark hero. -->
+  <defs>
+    <linearGradient id="mb" x1="22" y1="0" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3a2c47"/>
+      <stop offset=".6" stop-color="#2a2034"/>
+      <stop offset="1" stop-color="#1a1422"/>
+    </linearGradient>
+    <radialGradient id="bd" cx=".4" cy=".3" r=".8">
+      <stop offset="0" stop-color="#5a4766"/>
+      <stop offset=".6" stop-color="#2c2236"/>
+      <stop offset="1" stop-color="#140f1a"/>
+    </radialGradient>
+    <g id="wing">
+      <path d="M21 11.5Q16 5.2 10 5.6Q5 6 1 7.6Q4.6 9.6 4.8 14.8Q8 12.6 11 15.2Q13 12.4 16 13.6Q18.6 12.4 21 14.6Z" fill="url(#mb)" fill-opacity=".96"/>
+      <path d="M21 11.5Q16 5.2 10 5.6Q5 6 1 7.6" fill="none" stroke="#c7b4f2" stroke-width=".55" stroke-linecap="round" opacity=".7"/>
+      <path d="M10 5.7 4.8 14.8M10 5.7 11 15.2M10 5.7 16 13.6M10 5.7 2 7.4" fill="none" stroke="#6d5a80" stroke-width=".5" stroke-linecap="round" opacity=".85"/>
+      <path d="M10 5.7l-.6-1.5" stroke="#6d5a80" stroke-width=".6" stroke-linecap="round"/>
+    </g>
+    <filter id="fur" x="-30%" y="-30%" width="160%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="2" numOctaves="1" seed="5" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale=".9" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <use href="#wing"/>
+  <use href="#wing" transform="matrix(-1 0 0 1 48 0)"/>
+  <g filter="url(#fur)">
+    <path d="M21.6 7.6 21.2 3.2l2 3.4ZM26.4 7.6l.4-4.4-2 3.4Z" fill="#2c2236"/>
+    <ellipse cx="24" cy="13.4" rx="3.6" ry="4.8" fill="url(#bd)"/>
+    <circle cx="24" cy="8.8" r="2.7" fill="url(#bd)"/>
+  </g>
+  <path d="M21.4 3.6l.3 3.2M26.6 3.6l-.3 3.2" stroke="#c7b4f2" stroke-width=".4" stroke-linecap="round" opacity=".6"/>
+  <path d="M21.6 8.4a2.7 2.7 0 0 1 4.8 0" fill="none" stroke="#c7b4f2" stroke-width=".45" opacity=".55"/>
+  <circle cx="23" cy="8.9" r=".55" fill="#0a070c"/><circle cx="25" cy="8.9" r=".55" fill="#0a070c"/>
+  <circle cx="23.15" cy="8.75" r=".18" fill="#ffffff" opacity=".8"/><circle cx="25.15" cy="8.75" r=".18" fill="#ffffff" opacity=".8"/>
+</svg>

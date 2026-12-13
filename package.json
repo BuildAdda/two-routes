@@ -1,0 +1,36 @@
+{
+  "name": "tworoutes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TwoRoutes shop-and-ship platform (monorepo)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "test": "turbo run test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "seed": "npm run seed -w @tworoutes/api",
+    "docker:deps": "docker compose -f docker-compose.dev.yml up -d",
+    "docker:up": "docker compose up -d --build",
+    "docker:down": "docker compose down"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.27.0",
+    "@types/node": "^22.15.0",
+    "eslint": "^9.27.0",
+    "globals": "^16.5.0",
+    "prettier": "^3.5.3",
+    "turbo": "^2.5.4",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.33.0"
+  },
+  "engines": {
+    "node": ">=20.11"
+  },
+  "packageManager": "npm@10.9.2"
+}

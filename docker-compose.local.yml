@@ -1,0 +1,30 @@
+# Local override: host port 8080 is taken on this machine, so admin is exposed on 8081.
+# docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build api worker admin nginx
+x-e2e-env: &e2e-env
+  NODE_ENV: production
+  WEB_URL: http://localhost
+  ADMIN_URL: http://localhost:8081
+  API_PUBLIC_URL: http://localhost
+  NEXT_PUBLIC_SOCKET_URL: ''
+  NEXT_PUBLIC_SITE_URL: http://localhost
+  COOKIE_SECURE: 'false'
+  STORAGE_DIR: /app/storage
+
+services:
+  api:
+    environment: *e2e-env
+  worker:
+    environment: *e2e-env
+  web:
+    environment: *e2e-env
+    # NEXT_PUBLIC_SITE_URL is baked in at build time (canonical URLs, sitemap, JSON-LD).
+    build:
+      args: { NEXT_PUBLIC_SITE_URL: 'http://localhost' }
+  admin:
+    environment:
+      <<: *e2e-env
+      NEXT_PUBLIC_SITE_URL: http://localhost:8081
+    build:
+      args: { NEXT_PUBLIC_SITE_URL: 'http://localhost:8081', NEXT_PUBLIC_WEB_URL: 'http://localhost' }
+  nginx:
+    ports: !override ['80:80', '8081:8080']

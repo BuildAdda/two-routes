@@ -1,0 +1,60 @@
+{
+  "header": [
+    { "label": "How it works", "href": "/how-it-works", "newTab": false },
+    { "label": "Rates", "href": "/rates", "newTab": false },
+    { "label": "Services", "href": "/services", "newTab": false },
+    { "label": "Stores", "href": "/stores", "newTab": false },
+    { "label": "Ship to", "href": "/ship-to", "newTab": false },
+    { "label": "Help", "href": "/faqs", "newTab": false }
+  ],
+  "mobileExtra": [
+    { "label": "Blog & guides", "href": "/blog", "newTab": false },
+    { "label": "Prohibited items", "href": "/prohibited-items", "newTab": false },
+    { "label": "About us", "href": "/about", "newTab": false },
+    { "label": "Contact us", "href": "/contact", "newTab": false }
+  ],
+  "footerColumns": [
+    {
+      "title": "Service",
+      "links": [
+        { "label": "How it works", "href": "/how-it-works", "newTab": false },
+        { "label": "Services", "href": "/services", "newTab": false },
+        { "label": "Rates & calculator", "href": "/rates", "newTab": false },
+        { "label": "Countries we ship to", "href": "/ship-to", "newTab": false },
+        { "label": "Popular stores", "href": "/stores", "newTab": false }
+      ]
+    },
+    {
+      "title": "Help",
+      "links": [
+        { "label": "FAQs & help centre", "href": "/faqs", "newTab": false },
+        { "label": "Prohibited items", "href": "/prohibited-items", "newTab": false },
+        { "label": "Blog & guides", "href": "/blog", "newTab": false },
+        { "label": "Contact us", "href": "/contact", "newTab": false },
+        { "label": "Grievance Officer", "href": "/contact#grievance-officer", "newTab": false }
+      ]
+    },
+    {
+      "title": "Company",
+      "links": [
+        { "label": "About us", "href": "/about", "newTab": false },
+        { "label": "Sign up free", "href": "/signup", "newTab": false },
+        { "label": "Log in", "href": "/login", "newTab": false }
+      ]
+    },
+    {
+      "title": "Policies",
+      "links": [
+        { "label": "Terms & Conditions", "href": "/terms", "newTab": false },
+        { "label": "Privacy Policy", "href": "/privacy", "newTab": false },
+        { "label": "Shipping Policy", "href": "/shipping-policy", "newTab": false },
+        { "label": "Refund Policy", "href": "/refund-policy", "newTab": false },
+        { "label": "Cancellation Policy", "href": "/cancellation-policy", "newTab": false },
+        { "label": "Cookie Policy", "href": "/cookie-policy", "newTab": false }
+      ]
+    }
+  ],
+  "footerTagline": "Shop from any store in India and we ship it to you, worldwide. Free Indian address, 30 days free storage, pay in ₹ or $.",
+  "footerNote": "[Legal entity name] · CIN [CIN] · GSTIN [GSTIN] · Store names belong to their owners; we are not affiliated with them.",
+  "headerCta": { "loggedOutLabel": "Sign up free", "loggedInLabel": "My account" }
+}

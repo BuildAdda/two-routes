@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 10" width="40" height="10">
+  <title>Rakhi thread</title>
+  <!-- Twisted red-and-gold silk cord; repeats along the hero top edge and footer (Raksha Bandhan).
+       Tiles every 40px: slanted gold strands every 5px, rounded shading and a silk sheen. -->
+  <defs>
+    <linearGradient id="sd" x1="0" y1="3.2" x2="0" y2="6.8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".1"/>
+      <stop offset=".3" stop-color="#ffffff" stop-opacity=".38"/>
+      <stop offset=".55" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="1" stop-color="#2a0010" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="sw" x1="0" y1="5.6" x2="0" y2="9" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3a0612" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#3a0612" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="5.6" width="40" height="3.4" fill="url(#sw)"/>
+  <rect x="0" y="3.2" width="40" height="3.6" fill="#b0123f"/>
+  <g fill="#e8b23e">
+    <path d="M0 3.2h2.5l1.5 3.6H1.5Z"/><path d="M5 3.2h2.5L9 6.8H6.5Z"/><path d="M10 3.2h2.5l1.5 3.6h-2.5Z"/><path d="M15 3.2h2.5l1.5 3.6h-2.5Z"/>
+    <path d="M20 3.2h2.5l1.5 3.6h-2.5Z"/><path d="M25 3.2h2.5l1.5 3.6h-2.5Z"/><path d="M30 3.2h2.5l1.5 3.6h-2.5Z"/><path d="M35 3.2h2.5l1.5 3.6h-2.5Z"/>
+  </g>
+  <rect x="0" y="3.2" width="40" height="3.6" fill="url(#sd)"/>
+</svg>

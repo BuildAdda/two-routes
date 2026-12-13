@@ -1,0 +1,268 @@
+[
+  {
+    "question": "How does TwoRoutes work?",
+    "answer": "Sign up free and you get a personal Indian address with your own Suite ID. Use it as the delivery address when you shop on Indian websites. We receive your parcels, photograph and store them free for 30 days, combine them if you like, and ship them to you abroad by Express, Standard or Economy.",
+    "category": "Getting started",
+    "order": 0,
+    "published": true
+  },
+  {
+    "question": "Is the Indian address really free?",
+    "answer": "Yes. Signing up and using your Indian address is free, with no monthly fee. You only pay when you ship a parcel, plus any optional services you choose (such as insurance) and storage fees if you keep parcels longer than 30 days.",
+    "category": "Getting started",
+    "order": 1,
+    "published": true
+  },
+  {
+    "question": "What is a Suite ID and where do I put it?",
+    "answer": "Your Suite ID (for example TR10001) is the unique code that tells our warehouse the parcel is yours. Add it to address line 1 or next to your name on every order. Parcels without a Suite ID take longer to match.",
+    "category": "Getting started",
+    "order": 2,
+    "published": true
+  },
+  {
+    "question": "Which Indian stores can I shop from?",
+    "answer": "Almost any Indian online store that delivers within India: marketplaces, fashion and beauty brands, bookshops, electronics stores and small sellers. See our stores page for popular choices.",
+    "category": "Getting started",
+    "order": 3,
+    "published": true
+  },
+  {
+    "question": "Do I need an Indian phone number or bank account?",
+    "answer": "No. Use the phone number shown with your TwoRoutes address for delivery updates. Many Indian stores accept international cards; if one does not, try another payment option or store.",
+    "category": "Getting started",
+    "order": 4,
+    "published": true
+  },
+  {
+    "question": "How do I tell you a parcel is coming?",
+    "answer": "Add the store name and tracking number under \"Expected parcels\" in your account. It is optional, but it helps us check in your parcel faster.",
+    "category": "Getting started",
+    "order": 5,
+    "published": true
+  },
+  {
+    "question": "Who can open a TwoRoutes account?",
+    "answer": "Anyone aged 18 or over who lives in a country we ship to. You will need a valid email address and mobile number. For some shipments, couriers need a copy of your ID for export.",
+    "category": "Getting started",
+    "order": 6,
+    "published": true
+  },
+  {
+    "question": "Which countries do you ship to?",
+    "answer": "We ship from India to the countries listed in our calculator and on the Ship to page, including the USA, UK, UAE, Canada, Australia, Singapore and most of Europe. If your country shows \"contact us for a quote\", message us and we will price it for you.",
+    "category": "Shipping & delivery",
+    "order": 7,
+    "published": true
+  },
+  {
+    "question": "How long does delivery take?",
+    "answer": "Typically Express takes 4–6 working days, Standard 7–10 and Economy 12–15 working days after your box leaves our warehouse. Customs checks, remote areas and festival seasons can add time.",
+    "category": "Shipping & delivery",
+    "order": 8,
+    "published": true
+  },
+  {
+    "question": "How quickly do you dispatch after I pay?",
+    "answer": "We usually pack and hand your shipment to the courier within 1–2 working days of payment, once we have any documents needed for export.",
+    "category": "Shipping & delivery",
+    "order": 9,
+    "published": true
+  },
+  {
+    "question": "How can I track my shipment?",
+    "answer": "You get a tracking number as soon as the courier collects your box. Follow every step in your account under Shipments, and we send updates by email and WhatsApp.",
+    "category": "Shipping & delivery",
+    "order": 10,
+    "published": true
+  },
+  {
+    "question": "Do you deliver within India?",
+    "answer": "No. TwoRoutes ships from India to other countries only.",
+    "category": "Shipping & delivery",
+    "order": 11,
+    "published": true
+  },
+  {
+    "question": "What happens if my box arrives damaged or goes missing?",
+    "answer": "Take photos before opening, keep the packaging and tell us within 7 days of delivery. For missing shipments, contact us if the box has not arrived 10 working days after the latest expected date. We will open a claim with the courier as explained in our Shipping and Refund policies.",
+    "category": "Shipping & delivery",
+    "order": 12,
+    "published": true
+  },
+  {
+    "question": "Can I change the delivery address after shipping?",
+    "answer": "Before dispatch you can change it in your account. After the courier has collected the box, changes may not be possible and can cost extra. Please check the address and phone number carefully.",
+    "category": "Shipping & delivery",
+    "order": 13,
+    "published": true
+  },
+  {
+    "question": "How is the shipping price calculated?",
+    "answer": "We charge on chargeable weight: the higher of actual weight and volumetric weight (length × width × height in cm ÷ 5000), rounded up to the next 0.5 kg. The price includes freight, fuel surcharge, handling and GST. Try the calculator on our Rates page.",
+    "category": "Pricing & payment",
+    "order": 14,
+    "published": true
+  },
+  {
+    "question": "Why is my price based on a higher weight than the parcel?",
+    "answer": "Large, light boxes take more space on the aircraft, so couriers charge by size. Removing bulky store packaging and combining parcels usually lowers the volumetric weight.",
+    "category": "Pricing & payment",
+    "order": 15,
+    "published": true
+  },
+  {
+    "question": "Can I pay in US dollars?",
+    "answer": "Yes. Switch prices between ₹ and $ anywhere on the site. Tap the ⓘ icon to see the live exchange rate used.",
+    "category": "Pricing & payment",
+    "order": 16,
+    "published": true
+  },
+  {
+    "question": "Which payment methods do you accept?",
+    "answer": "Debit and credit cards (including international cards), UPI, net banking and wallets through Razorpay, our secure payment gateway. You can also use your TwoRoutes wallet balance.",
+    "category": "Pricing & payment",
+    "order": 17,
+    "published": true
+  },
+  {
+    "question": "What if the final weight is different from my quote?",
+    "answer": "We weigh and measure your packed box. If it is lighter, the difference goes to your wallet automatically. If it is heavier, we ask you to pay the difference before dispatch.",
+    "category": "Pricing & payment",
+    "order": 18,
+    "published": true
+  },
+  {
+    "question": "Are there any hidden charges?",
+    "answer": "No. Every charge is shown before you pay. The only costs we cannot control are import duties and taxes in your country, which customs decides and the receiver pays. We show an estimate.",
+    "category": "Pricing & payment",
+    "order": 19,
+    "published": true
+  },
+  {
+    "question": "Do I get a GST invoice?",
+    "answer": "Yes. A GST tax invoice is issued for every payment and is available in your account under Payments.",
+    "category": "Pricing & payment",
+    "order": 20,
+    "published": true
+  },
+  {
+    "question": "Who pays customs duty?",
+    "answer": "Import duties and taxes are set by your country and paid by the receiver, usually to the courier at delivery. We show an estimate before you pay for shipping.",
+    "category": "Customs & duties",
+    "order": 21,
+    "published": true
+  },
+  {
+    "question": "Is there still a duty-free limit for the USA?",
+    "answer": "The US$800 duty-free allowance ended for all countries on 29 August 2025, so most parcels to the USA can now attract duty regardless of value. Read our customs duty guide for details.",
+    "category": "Customs & duties",
+    "order": 22,
+    "published": true
+  },
+  {
+    "question": "What do I write on the customs form?",
+    "answer": "Describe each item clearly (for example \"women’s cotton kurta\"), the quantity and the price you paid. Honest declarations clear faster; under-declaring is illegal and can lead to seizure or fines.",
+    "category": "Customs & duties",
+    "order": 23,
+    "published": true
+  },
+  {
+    "question": "Does marking a parcel as a gift avoid duty?",
+    "answer": "Not automatically. Some countries give a small allowance for genuine gifts between individuals, but many do not. Declare gifts honestly with a fair value.",
+    "category": "Customs & duties",
+    "order": 24,
+    "published": true
+  },
+  {
+    "question": "How long can parcels stay in my locker?",
+    "answer": "Each parcel is stored free for 30 days from the day it is checked in. After that a small daily storage fee applies, shown in your account. We remind you before free storage ends.",
+    "category": "Storage & consolidation",
+    "order": 25,
+    "published": true
+  },
+  {
+    "question": "Can you combine several parcels into one box?",
+    "answer": "Yes. Select the parcels in your locker and create one shipment. We pack them together and remove extra packaging when it is safe to do so. Combining usually saves a lot on shipping.",
+    "category": "Storage & consolidation",
+    "order": 26,
+    "published": true
+  },
+  {
+    "question": "Will you open my parcels?",
+    "answer": "We photograph the outside of every parcel. We may open parcels to repack them, to check for prohibited items, or when the courier or law requires it. You can also request photos of the contents.",
+    "category": "Storage & consolidation",
+    "order": 27,
+    "published": true
+  },
+  {
+    "question": "Can you return an item to the Indian seller?",
+    "answer": "Yes, if you tell us while it is still in your locker. We can hand it back to the seller’s courier or send it to their return address in India for a small fee shown before you confirm.",
+    "category": "Storage & consolidation",
+    "order": 28,
+    "published": true
+  },
+  {
+    "question": "Can I ship food from India?",
+    "answer": "Factory-sealed, labelled, shelf-stable food in personal quantities usually ships fine. Homemade food, meat, dairy such as ghee, fresh produce and seeds are restricted in many countries. See our food and Ayurveda guide.",
+    "category": "Prohibited items",
+    "order": 29,
+    "published": true
+  },
+  {
+    "question": "Can I ship Ayurvedic medicines or prescription medicines?",
+    "answer": "Personal quantities may be allowed with a prescription and invoice, depending on the destination. Customs can hold or destroy medicines that are not approved locally. Controlled medicines are not accepted. Ask us before you buy.",
+    "category": "Prohibited items",
+    "order": 30,
+    "published": true
+  },
+  {
+    "question": "Can I send phones, laptops or power banks?",
+    "answer": "Devices with built-in batteries can usually go by courier. Loose lithium batteries and power banks cannot be shipped by air.",
+    "category": "Prohibited items",
+    "order": 31,
+    "published": true
+  },
+  {
+    "question": "What happens if I buy a prohibited item?",
+    "answer": "We will contact you. The item can be returned to the seller in India at your cost or disposed of as required by law. The rest of your parcels can still be shipped.",
+    "category": "Prohibited items",
+    "order": 32,
+    "published": true
+  },
+  {
+    "question": "How do I contact support?",
+    "answer": "Message us on WhatsApp, use live chat on the website, or email us. Real people reply within one working day. See the Contact page for details.",
+    "category": "Account & support",
+    "order": 33,
+    "published": true
+  },
+  {
+    "question": "How do I download my old records?",
+    "answer": "Open Records & Downloads in your account. Records stay visible for 60 days after they close; we then remind you and give a final 7-day window to download before they are archived.",
+    "category": "Account & support",
+    "order": 34,
+    "published": true
+  },
+  {
+    "question": "How do I stop marketing messages?",
+    "answer": "Turn off marketing in Account → Profile → Communication preferences, reply STOP on WhatsApp or use the unsubscribe link in any email. You will still get important messages about your parcels.",
+    "category": "Account & support",
+    "order": 35,
+    "published": true
+  },
+  {
+    "question": "How do I delete my account and data?",
+    "answer": "Email our privacy contact or ask from your profile. We close the account once your locker is empty and charges are settled, and delete your data except records the law requires us to keep. See our Privacy Policy.",
+    "category": "Account & support",
+    "order": 36,
+    "published": true
+  },
+  {
+    "question": "How do I raise a complaint?",
+    "answer": "Contact support first. If you are not satisfied, write to our Grievance Officer (details on the Contact page). We acknowledge complaints within 48 hours and aim to resolve them within 15 days.",
+    "category": "Account & support",
+    "order": 37,
+    "published": true
+  }
+]

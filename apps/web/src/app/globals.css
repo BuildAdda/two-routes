@@ -1,0 +1,207 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Floating layers (tailwind zIndex scale):
+ *   announce 30 < header 40 < chat button 45 < cookie bar 50 < mobile menu 60 < dialogs 70 < skip link 80
+ * The cookie bar publishes its height in --cookie-h so the chat button sits above it,
+ * and every bottom-fixed element adds env(safe-area-inset-bottom).
+ */
+:root {
+  --cookie-h: 0px;
+  --header-h: 4rem;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-h) + 0.75rem);
+  }
+  body {
+    @apply bg-white font-sans text-base text-ink antialiased;
+    overflow-x: clip;
+  }
+  /* Headings (CMS and policy HTML too) use the display font; weights still come from each heading's classes. */
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+  img,
+  video,
+  iframe {
+    max-width: 100%;
+  }
+  :focus-visible {
+    @apply outline-none ring-4 ring-teal/30;
+  }
+  a:focus-visible,
+  button:focus-visible,
+  summary:focus-visible {
+    @apply rounded-md outline-2 outline-offset-2 outline-teal;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* iOS zooms into inputs under 16px: keep every form control at 16px on phones. */
+@media (max-width: 767px) {
+  input:not([type='checkbox']):not([type='radio']):not([type='range']),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+@layer components {
+  /* Rich text from CMS (policies, pages, blog). HTML is sanitised by the API. */
+  .prose-tr {
+    @apply max-w-none text-base leading-7 text-ink-soft;
+    overflow-wrap: anywhere;
+  }
+  .prose-tr > :first-child {
+    @apply mt-0;
+  }
+  .prose-tr h2 {
+    @apply mb-3 mt-8 text-xl font-bold text-navy sm:text-2xl;
+  }
+  .prose-tr h3 {
+    @apply mb-2 mt-6 text-lg font-semibold text-navy;
+  }
+  .prose-tr h4 {
+    @apply mb-2 mt-5 font-semibold text-navy;
+  }
+  .prose-tr p {
+    @apply mb-4;
+  }
+  .prose-tr ul {
+    @apply mb-4 list-disc space-y-1 pl-6;
+  }
+  .prose-tr ol {
+    @apply mb-4 list-decimal space-y-1 pl-6;
+  }
+  .prose-tr a {
+    @apply font-medium text-teal underline underline-offset-2;
+  }
+  .prose-tr strong {
+    @apply font-semibold text-ink;
+  }
+  .prose-tr blockquote {
+    @apply mb-4 border-l-4 border-teal-100 pl-4 italic;
+  }
+  .prose-tr img {
+    @apply my-4 h-auto rounded-xl;
+  }
+  .prose-tr hr {
+    @apply my-8 border-line;
+  }
+  /* Wide tables scroll inside themselves instead of the page. */
+  .prose-tr table {
+    @apply mb-4 block w-full overflow-x-auto text-sm;
+    border-collapse: collapse;
+  }
+  .prose-tr th,
+  .prose-tr td {
+    @apply border border-line px-3 py-2 text-left align-top;
+  }
+  .prose-tr th {
+    @apply bg-surface font-semibold text-navy;
+  }
+  .prose-invert-tr {
+    @apply text-navy-100;
+  }
+  .prose-invert-tr h2,
+  .prose-invert-tr h3,
+  .prose-invert-tr strong {
+    @apply text-white;
+  }
+  .prose-invert-tr a {
+    @apply text-orange;
+  }
+
+  .section {
+    @apply py-12 sm:py-16 lg:py-20;
+  }
+  /* Minimalism (UI Style Guide v2.2): light display headings, small uppercase labels, hairlines. */
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.16em] text-teal;
+  }
+  /* Fluid type: Display 40 / H1 32 Light on desktop, 28 px on a 360 px phone. */
+  .h1-fluid {
+    font-size: clamp(1.75rem, 1.3rem + 2vw, 2.75rem);
+    @apply font-light leading-[1.15] tracking-tight;
+  }
+  .h2-fluid {
+    font-size: clamp(1.5rem, 1.25rem + 1.1vw, 2rem);
+    @apply font-light leading-tight tracking-tight;
+  }
+  .lead-fluid {
+    font-size: clamp(1rem, 0.95rem + 0.35vw, 1.1875rem);
+    @apply leading-relaxed;
+  }
+  /* One black pill = the main action; everything else is an outline pill or an underlined text link. */
+  .btn {
+    @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-6 py-2.5 text-base font-semibold transition duration-200 focus-visible:ring-4;
+  }
+  .btn-accent,
+  .btn-primary {
+    @apply bg-navy text-white hover:bg-navy-600;
+  }
+  .btn-outline {
+    @apply border border-line bg-white text-navy hover:border-navy;
+  }
+  .btn-outline-light {
+    @apply border border-white/40 text-white hover:bg-white/10;
+  }
+  .skeleton {
+    @apply animate-pulse rounded-xl bg-navy-50;
+  }
+  /* Text link, the guide's secondary action. */
+  .link-quiet {
+    @apply font-medium text-navy underline decoration-line underline-offset-4 hover:decoration-navy;
+  }
+}
+
+/* Floating chat button: always above the cookie bar, account bottom bar and page action bars. */
+.chat-fab {
+  bottom: calc(1rem + var(--cookie-h) + env(safe-area-inset-bottom));
+}
+.chat-fab[data-raised] {
+  bottom: calc(4.75rem + var(--cookie-h) + env(safe-area-inset-bottom));
+}
+body[data-actionbar] .chat-fab {
+  bottom: calc(9.5rem + var(--cookie-h) + env(safe-area-inset-bottom));
+}
+@media (min-width: 1024px) {
+  .chat-fab,
+  .chat-fab[data-raised] {
+    bottom: calc(1.5rem + var(--cookie-h));
+  }
+  body[data-actionbar] .chat-fab {
+    bottom: calc(6rem + var(--cookie-h));
+  }
+}
+
+/* On a dark block the main button turns white so it still stands out.
+   Attribute selectors on purpose: a ".bg-navy" class selector makes Tailwind treat this rule as part of the
+   bg-navy utility, and then "@apply bg-navy" in .btn-accent becomes a circular dependency. */
+:where([class~='bg-navy'], [class~='bg-navy-900']) :is(.btn-accent, .btn-primary) {
+  background-color: #ffffff;
+  color: theme('colors.navy.DEFAULT');
+}
+:where([class~='bg-navy'], [class~='bg-navy-900']) :is(.btn-accent, .btn-primary):hover {
+  background-color: theme('colors.navy.50');
+}

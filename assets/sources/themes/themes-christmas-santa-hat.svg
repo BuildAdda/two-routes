@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 40" width="48" height="40">
+  <title>Santa hat for the logo</title>
+  <!-- Logo decoration (Christmas). Sits tilted on the top-left corner of the logo mark.
+       Crimson velvet (gradient + fine noise), soft folds, turbulence-textured fur trim and pompom. -->
+  <defs>
+    <linearGradient id="v" x1="8" y1="30" x2="42" y2="8" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6d0911"/>
+      <stop offset=".3" stop-color="#b3111d"/>
+      <stop offset=".55" stop-color="#dc2a33"/>
+      <stop offset=".78" stop-color="#b8141f"/>
+      <stop offset="1" stop-color="#5e070e"/>
+    </linearGradient>
+    <radialGradient id="sh" cx="21" cy="15" r="11" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9088" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff9088" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".45" stop-color="#f6f3ee"/>
+      <stop offset="1" stop-color="#b7c0cd"/>
+    </linearGradient>
+    <radialGradient id="fp" cx=".38" cy=".32" r=".75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#eeebe5"/>
+      <stop offset="1" stop-color="#a9b3c2"/>
+    </radialGradient>
+    <filter id="vel" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.4 .6" numOctaves="2" seed="7" result="n"/>
+      <feColorMatrix in="n" values="0 0 0 0 .2 0 0 0 0 0 0 0 0 0 .02 1.1 0 0 0 -.45" result="g"/>
+      <feComposite in="g" in2="SourceGraphic" operator="in" result="t"/>
+      <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="t"/></feMerge>
+    </filter>
+    <filter id="fur" x="-15%" y="-25%" width="130%" height="150%">
+      <feTurbulence type="fractalNoise" baseFrequency="1.2" numOctaves="2" seed="3" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="1.7" xChannelSelector="R" yChannelSelector="G" result="d"/>
+      <feColorMatrix in="n" values="0 0 0 0 .5 0 0 0 0 .54 0 0 0 0 .62 .8 0 0 0 -.28" result="g"/>
+      <feComposite in="g" in2="d" operator="in" result="t"/>
+      <feMerge><feMergeNode in="d"/><feMergeNode in="t"/></feMerge>
+    </filter>
+    <clipPath id="c"><path d="M7 30C8.5 17 17 7.5 29 6c7-.9 12.5 2.6 14.6 8.6-3.4-2.2-7.6-2.4-10.4-.3 2.6 4.6 4.1 10 4.8 15.7Z"/></clipPath>
+    <filter id="b" x="-30%" y="-60%" width="160%" height="220%"><feGaussianBlur stdDeviation=".8"/></filter>
+  </defs>
+  <!-- soft contact shadow -->
+  <ellipse cx="22.5" cy="36.6" rx="17" ry="1.8" fill="#1b0a10" opacity=".28" filter="url(#b)"/>
+  <!-- velvet body -->
+  <path d="M7 30C8.5 17 17 7.5 29 6c7-.9 12.5 2.6 14.6 8.6-3.4-2.2-7.6-2.4-10.4-.3 2.6 4.6 4.1 10 4.8 15.7Z" fill="url(#v)" filter="url(#vel)"/>
+  <path d="M10 29C11.5 18 18 10 27 7.6c-5 4-8 11-8.6 21.4Z" fill="url(#sh)"/>
+  <!-- folds: shadow creases and a lit ridge -->
+  <g fill="none" stroke-linecap="round" filter="url(#b)">
+    <path d="M22.5 29c.6-7 3-13.4 7.5-18" stroke="#4a050b" stroke-width="2" opacity=".55"/>
+    <path d="M33.4 14.4c2.4 4.6 3.8 9.8 4.5 15" stroke="#3d0409" stroke-width="1.8" opacity=".6"/>
+    <path d="M17 29c1-8 4.2-14.6 9.6-19.4" stroke="#ff7a74" stroke-width="1.1" opacity=".5"/>
+    <path d="M33.8 13c3-1.4 6.4-1 9.2.8" stroke="#ff9a90" stroke-width=".9" opacity=".55"/>
+  </g>
+  <!-- shadow cast by the trim and pompom -->
+  <g clip-path="url(#c)">
+    <ellipse cx="22" cy="27.2" rx="18" ry="1.9" fill="#3a0308" opacity=".55" filter="url(#b)"/>
+      <circle cx="42.6" cy="18.2" r="4.2" fill="#3a0308" opacity=".45" filter="url(#b)"/>
+  </g>
+  <!-- fur trim and pompom -->
+  <rect x="3" y="26.4" width="38" height="9.6" rx="4.8" fill="url(#fb)" filter="url(#fur)"/>
+  <path d="M7 28.2c9-1.2 21-1.2 30 0" fill="none" stroke="#ffffff" stroke-width="1.2" stroke-linecap="round" opacity=".9" filter="url(#b)"/>
+  <circle cx="43.6" cy="16.2" r="4.4" fill="url(#fp)" filter="url(#fur)"/>
+</svg>

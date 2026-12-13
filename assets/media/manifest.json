@@ -1,0 +1,408 @@
+[
+  {
+    "folder": "about",
+    "name": "about-story-india-to-world.webp",
+    "alt": "Gateway of India in Mumbai at sunset with boats in the harbour",
+    "width": 1600,
+    "height": 1000
+  },
+  {
+    "folder": "banners",
+    "name": "banners-dashboard-combine-tip-desktop.webp",
+    "alt": "Woman packing parcels into one box among a stack of boxes, with a Save more badge (desktop banner)",
+    "width": 1920,
+    "height": 640
+  },
+  {
+    "folder": "banners",
+    "name": "banners-dashboard-combine-tip-mobile.webp",
+    "alt": "Woman packing parcels into one box among a stack of boxes, with a Save more badge (mobile banner)",
+    "width": 800,
+    "height": 1000
+  },
+  {
+    "folder": "banners",
+    "name": "banners-home-hero-consolidation-save-desktop.webp",
+    "alt": "Man sealing several cardboard boxes with tape, with a Save up to 70% badge (desktop banner)",
+    "width": 1920,
+    "height": 640
+  },
+  {
+    "folder": "banners",
+    "name": "banners-home-hero-consolidation-save-mobile.webp",
+    "alt": "Man sealing several cardboard boxes with tape, with a Save up to 70% badge (mobile banner)",
+    "width": 800,
+    "height": 1000
+  },
+  {
+    "folder": "banners",
+    "name": "banners-home-hero-festive-shopping-desktop.webp",
+    "alt": "Two smiling women in festive Indian clothes holding gifts, with a 190+ countries badge (desktop banner)",
+    "width": 1920,
+    "height": 640
+  },
+  {
+    "folder": "banners",
+    "name": "banners-home-hero-festive-shopping-mobile.webp",
+    "alt": "Two smiling women in festive Indian clothes holding gifts, with a 190+ countries badge (mobile banner)",
+    "width": 800,
+    "height": 1000
+  },
+  {
+    "folder": "banners",
+    "name": "banners-home-hero-free-storage-desktop.webp",
+    "alt": "Long warehouse aisle with shelves full of parcels, with a 30 days free badge (desktop banner)",
+    "width": 1920,
+    "height": 640
+  },
+  {
+    "folder": "banners",
+    "name": "banners-home-hero-free-storage-mobile.webp",
+    "alt": "Long warehouse aisle with shelves full of parcels, with a 30 days free badge (mobile banner)",
+    "width": 800,
+    "height": 1000
+  },
+  {
+    "folder": "banners",
+    "name": "banners-home-hero-pay-inr-usd-desktop.webp",
+    "alt": "Smiling woman paying for an order on her phone with a card (desktop banner)",
+    "width": 1920,
+    "height": 640
+  },
+  {
+    "folder": "banners",
+    "name": "banners-home-hero-pay-inr-usd-mobile.webp",
+    "alt": "Smiling woman paying for an order on her phone with a card (mobile banner)",
+    "width": 800,
+    "height": 1000
+  },
+  {
+    "folder": "blog",
+    "name": "blog-cover-ayurveda-food-rules.webp",
+    "alt": "Bowls of colourful Indian spice powders",
+    "width": 1200,
+    "height": 630
+  },
+  {
+    "folder": "blog",
+    "name": "blog-cover-customs-duty-guide.webp",
+    "alt": "Container port with cranes at sunset",
+    "width": 1200,
+    "height": 630
+  },
+  {
+    "folder": "blog",
+    "name": "blog-cover-diwali-gifts-abroad.webp",
+    "alt": "Clay diyas glowing on Diwali night",
+    "width": 1200,
+    "height": 630
+  },
+  {
+    "folder": "blog",
+    "name": "blog-cover-indian-stores-abroad.webp",
+    "alt": "Woman shopping online on a laptop with a card at home",
+    "width": 1200,
+    "height": 630
+  },
+  {
+    "folder": "blog",
+    "name": "blog-cover-ship-india-to-usa.webp",
+    "alt": "Airplane wing above the clouds on a long-haul flight",
+    "width": 1200,
+    "height": 630
+  },
+  {
+    "folder": "blog",
+    "name": "blog-cover-volumetric-weight.webp",
+    "alt": "Measuring tape extended to measure a parcel",
+    "width": 1200,
+    "height": 630
+  },
+  {
+    "folder": "brand",
+    "name": "brand-favicon.ico",
+    "alt": "TwoRoutes favicon",
+    "width": 48,
+    "height": 48
+  },
+  {
+    "folder": "brand",
+    "name": "brand-favicon.svg",
+    "alt": "TwoRoutes app icon",
+    "width": 48,
+    "height": 48
+  },
+  {
+    "folder": "brand",
+    "name": "brand-logo-light.svg",
+    "alt": "TwoRoutes logo in white for dark backgrounds",
+    "width": 224,
+    "height": 48
+  },
+  {
+    "folder": "brand",
+    "name": "brand-logo-primary.svg",
+    "alt": "TwoRoutes logo",
+    "width": 224,
+    "height": 48
+  },
+  {
+    "folder": "brand",
+    "name": "brand-og-default.png",
+    "alt": "TwoRoutes — Shop from India, ship worldwide",
+    "width": 1200,
+    "height": 630
+  },
+  {
+    "folder": "contact",
+    "name": "contact-hero-support.webp",
+    "alt": "Customer support agent with a headset helping a customer",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "folder": "home",
+    "name": "home-address-suite-card.webp",
+    "alt": "Address card showing a TwoRoutes Indian warehouse address with a personal Suite ID",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "folder": "how-it-works",
+    "name": "how-it-works-step-receive.webp",
+    "alt": "Warehouse worker scanning a parcel as it arrives",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "folder": "how-it-works",
+    "name": "how-it-works-step-ship.webp",
+    "alt": "Parcel being sealed with tape before it ships",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "folder": "how-it-works",
+    "name": "how-it-works-step-shop.webp",
+    "alt": "Shopping online on a phone and paying with a card",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "folder": "how-it-works",
+    "name": "how-it-works-step-signup.webp",
+    "alt": "Smiling young man signing up on his phone",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "folder": "how-it-works",
+    "name": "how-it-works-step-track.webp",
+    "alt": "Courier handing a parcel to a smiling customer at her door",
+    "width": 1200,
+    "height": 900
+  },
+  {
+    "folder": "rates",
+    "name": "rates-hero-calculator.webp",
+    "alt": "Parcel being packed carefully with protective filling before weighing",
+    "width": 1600,
+    "height": 900
+  },
+  {
+    "folder": "services",
+    "name": "services-card-consolidation.webp",
+    "alt": "Packer sealing a large carton with a tape gun",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "folder": "services",
+    "name": "services-card-gifts.webp",
+    "alt": "Festive gift boxes with marigolds and lights ready to send abroad",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "folder": "services",
+    "name": "services-card-shop-and-ship.webp",
+    "alt": "Stack of delivered parcels waiting at a doorway",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "folder": "services",
+    "name": "services-card-storage.webp",
+    "alt": "Cardboard boxes stored on tall warehouse shelves",
+    "width": 1200,
+    "height": 800
+  },
+  {
+    "folder": "ship-to",
+    "name": "ship-to-cover-world-desktop.webp",
+    "alt": "World map of the Indian Ocean with small ships and pins (desktop banner)",
+    "width": 1920,
+    "height": 640
+  },
+  {
+    "folder": "ship-to",
+    "name": "ship-to-cover-world-mobile.webp",
+    "alt": "World map of the Indian Ocean with small ships and pins (mobile banner)",
+    "width": 800,
+    "height": 1000
+  },
+  {
+    "folder": "stores",
+    "name": "stores-logo-generic-ayurveda.svg",
+    "alt": "Ayurveda and wellness store category icon",
+    "width": 96,
+    "height": 96
+  },
+  {
+    "folder": "stores",
+    "name": "stores-logo-generic-beauty.svg",
+    "alt": "Beauty store category icon",
+    "width": 96,
+    "height": 96
+  },
+  {
+    "folder": "stores",
+    "name": "stores-logo-generic-books.svg",
+    "alt": "Books store category icon",
+    "width": 96,
+    "height": 96
+  },
+  {
+    "folder": "stores",
+    "name": "stores-logo-generic-electronics.svg",
+    "alt": "Electronics store category icon",
+    "width": 96,
+    "height": 96
+  },
+  {
+    "folder": "stores",
+    "name": "stores-logo-generic-fashion.svg",
+    "alt": "Fashion store category icon",
+    "width": 96,
+    "height": 96
+  },
+  {
+    "folder": "stores",
+    "name": "stores-logo-generic-food.svg",
+    "alt": "Food and snacks store category icon",
+    "width": 96,
+    "height": 96
+  },
+  {
+    "folder": "stores",
+    "name": "stores-logo-generic-home.svg",
+    "alt": "Home and decor store category icon",
+    "width": 96,
+    "height": 96
+  },
+  {
+    "folder": "stores",
+    "name": "stores-logo-generic-jewellery.svg",
+    "alt": "Jewellery store category icon",
+    "width": 96,
+    "height": 96
+  },
+  {
+    "folder": "stores",
+    "name": "stores-logo-generic-marketplace.svg",
+    "alt": "Marketplace store category icon",
+    "width": 96,
+    "height": 96
+  },
+  {
+    "folder": "themes",
+    "name": "themes-christmas-holly.svg",
+    "alt": "Glossy holly sprig with spiked green leaves and red berries (Christmas accent)",
+    "width": 64,
+    "height": 40
+  },
+  {
+    "folder": "themes",
+    "name": "themes-christmas-santa-hat.svg",
+    "alt": "Red velvet Santa hat with white fur trim (Christmas logo decoration)",
+    "width": 48,
+    "height": 40
+  },
+  {
+    "folder": "themes",
+    "name": "themes-diwali-diya.svg",
+    "alt": "Clay diya with an oil pool and a glowing flame (Diwali accent)",
+    "width": 40,
+    "height": 40
+  },
+  {
+    "folder": "themes",
+    "name": "themes-halloween-bat.svg",
+    "alt": "Dark bat with wings spread and a soft lavender rim light (Halloween accent)",
+    "width": 48,
+    "height": 24
+  },
+  {
+    "folder": "themes",
+    "name": "themes-halloween-pumpkin.svg",
+    "alt": "Ribbed orange pumpkin with a woody stem and a leaf (Halloween accent)",
+    "width": 40,
+    "height": 36
+  },
+  {
+    "folder": "themes",
+    "name": "themes-holi-band.svg",
+    "alt": "Row of colourful Holi powder puffs that repeats along the footer",
+    "width": 120,
+    "height": 12
+  },
+  {
+    "folder": "themes",
+    "name": "themes-holi-colour-dots.svg",
+    "alt": "Small puffs of pink, yellow, teal and blue Holi powder (Holi logo decoration)",
+    "width": 28,
+    "height": 28
+  },
+  {
+    "folder": "themes",
+    "name": "themes-holi-splash.svg",
+    "alt": "Billowing clouds of Holi colour powder with flying specks (Holi accent)",
+    "width": 160,
+    "height": 120
+  },
+  {
+    "folder": "themes",
+    "name": "themes-rakhi-flower.svg",
+    "alt": "Layered marigold with a red centre and gold bead (Raksha Bandhan accent)",
+    "width": 32,
+    "height": 32
+  },
+  {
+    "folder": "themes",
+    "name": "themes-rakhi-rakhi.svg",
+    "alt": "Rakhi with a marigold medallion, pearls and gold bead on a twisted silk cord (Raksha Bandhan)",
+    "width": 120,
+    "height": 48
+  },
+  {
+    "folder": "themes",
+    "name": "themes-rakhi-thread.svg",
+    "alt": "Twisted red and gold silk cord that repeats along an edge (Raksha Bandhan)",
+    "width": 40,
+    "height": 10
+  },
+  {
+    "folder": "themes",
+    "name": "themes-winter-snowdrift.svg",
+    "alt": "Soft white snow edge that repeats along the footer (Winter and Christmas)",
+    "width": 240,
+    "height": 20
+  },
+  {
+    "folder": "themes",
+    "name": "themes-winter-snowflake.svg",
+    "alt": "Six-armed ice-blue snowflake crystal (Winter and Christmas accent)",
+    "width": 24,
+    "height": 24
+  }
+]

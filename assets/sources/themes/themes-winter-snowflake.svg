@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24">
+  <title>Snowflake</title>
+  <!-- Logo + hero decoration (Winter, Christmas). Six-armed dendrite ice crystal: cool blue edge
+       for contrast on white, pale glassy body that also reads on navy, white glints. -->
+  <defs>
+    <path id="arm" d="M12 12V1.8M12 4.6 9.6 2.7M12 4.6l2.4-1.9M12 7.6 8.8 5.3M12 7.6l3.2-2.3M12 10l-1.6-1.1M12 10l1.6-1.1"/>
+    <filter id="gl" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation=".6" flood-color="#7fb8f0" flood-opacity=".6"/>
+    </filter>
+  </defs>
+  <g filter="url(#gl)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <g stroke="#4f8fd4" stroke-width="2">
+      <use href="#arm"/><use href="#arm" transform="rotate(60 12 12)"/><use href="#arm" transform="rotate(120 12 12)"/>
+      <use href="#arm" transform="rotate(180 12 12)"/><use href="#arm" transform="rotate(240 12 12)"/><use href="#arm" transform="rotate(300 12 12)"/>
+    </g>
+    <g stroke="#d6ebff" stroke-width="1.1">
+      <use href="#arm"/><use href="#arm" transform="rotate(60 12 12)"/><use href="#arm" transform="rotate(120 12 12)"/>
+      <use href="#arm" transform="rotate(180 12 12)"/><use href="#arm" transform="rotate(240 12 12)"/><use href="#arm" transform="rotate(300 12 12)"/>
+    </g>
+  </g>
+  <path d="M12 9.6l2.1 1.2v2.4L12 14.4l-2.1-1.2v-2.4Z" fill="#eaf5ff" stroke="#4f8fd4" stroke-width=".6"/>
+  <path d="M12 10.6l1.2.7v1.4l-1.2.7-1.2-.7v-1.4Z" fill="#ffffff"/>
+  <g fill="#ffffff">
+    <circle cx="12" cy="2.2" r=".55"/><circle cx="20.6" cy="7.2" r=".45"/><circle cx="3.4" cy="16.8" r=".45"/>
+  </g>
+</svg>

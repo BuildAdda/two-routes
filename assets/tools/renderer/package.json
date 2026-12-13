@@ -1,0 +1,10 @@
+{
+  "name": "tworoutes-asset-renderer",
+  "private": true,
+  "description": "Throwaway helper for code/assets/tools/render.mjs (NOT part of the npm workspaces). Install with: npm install --prefix assets/tools/renderer",
+  "type": "module",
+  "dependencies": {
+    "opentype.js": "^2.0.0",
+    "sharp": "^0.34.0"
+  }
+}

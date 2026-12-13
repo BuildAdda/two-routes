@@ -1,0 +1,338 @@
+[
+  {
+    "name": "Amazon India",
+    "url": "https://www.amazon.in",
+    "category": "Marketplace",
+    "order": 0,
+    "published": true
+  },
+  {
+    "name": "Flipkart",
+    "url": "https://www.flipkart.com",
+    "category": "Marketplace",
+    "order": 1,
+    "published": true
+  },
+  {
+    "name": "Meesho",
+    "url": "https://www.meesho.com",
+    "category": "Marketplace",
+    "order": 2,
+    "published": true
+  },
+  {
+    "name": "Tata CLiQ",
+    "url": "https://www.tatacliq.com",
+    "category": "Marketplace",
+    "order": 3,
+    "published": true
+  },
+  {
+    "name": "Snapdeal",
+    "url": "https://www.snapdeal.com",
+    "category": "Marketplace",
+    "order": 4,
+    "published": true
+  },
+  {
+    "name": "JioMart",
+    "url": "https://www.jiomart.com",
+    "category": "Marketplace",
+    "order": 5,
+    "published": true
+  },
+  {
+    "name": "Myntra",
+    "url": "https://www.myntra.com",
+    "category": "Fashion",
+    "order": 6,
+    "published": true
+  },
+  {
+    "name": "AJIO",
+    "url": "https://www.ajio.com",
+    "category": "Fashion",
+    "order": 7,
+    "published": true
+  },
+  {
+    "name": "FabIndia",
+    "url": "https://www.fabindia.com",
+    "category": "Fashion",
+    "order": 8,
+    "published": true
+  },
+  {
+    "name": "Biba",
+    "url": "https://www.biba.in",
+    "category": "Fashion",
+    "order": 9,
+    "published": true
+  },
+  {
+    "name": "W for Woman",
+    "url": "https://wforwoman.com",
+    "category": "Fashion",
+    "order": 10,
+    "published": true
+  },
+  {
+    "name": "Manyavar",
+    "url": "https://www.manyavar.com",
+    "category": "Fashion",
+    "order": 11,
+    "published": true
+  },
+  {
+    "name": "Global Desi",
+    "url": "https://www.globaldesi.in",
+    "category": "Fashion",
+    "order": 12,
+    "published": true
+  },
+  {
+    "name": "Libas",
+    "url": "https://www.libas.in",
+    "category": "Fashion",
+    "order": 13,
+    "published": true
+  },
+  {
+    "name": "Bewakoof",
+    "url": "https://www.bewakoof.com",
+    "category": "Fashion",
+    "order": 14,
+    "published": true
+  },
+  {
+    "name": "The Souled Store",
+    "url": "https://www.thesouledstore.com",
+    "category": "Fashion",
+    "order": 15,
+    "published": true
+  },
+  {
+    "name": "Nykaa",
+    "url": "https://www.nykaa.com",
+    "category": "Beauty",
+    "order": 16,
+    "published": true
+  },
+  {
+    "name": "Purplle",
+    "url": "https://www.purplle.com",
+    "category": "Beauty",
+    "order": 17,
+    "published": true
+  },
+  {
+    "name": "Mamaearth",
+    "url": "https://mamaearth.in",
+    "category": "Beauty",
+    "order": 18,
+    "published": true
+  },
+  {
+    "name": "SUGAR Cosmetics",
+    "url": "https://in.sugarcosmetics.com",
+    "category": "Beauty",
+    "order": 19,
+    "published": true
+  },
+  {
+    "name": "Forest Essentials",
+    "url": "https://www.forestessentialsindia.com",
+    "category": "Beauty",
+    "order": 20,
+    "published": true
+  },
+  {
+    "name": "Kama Ayurveda",
+    "url": "https://www.kamaayurveda.com",
+    "category": "Ayurveda & wellness",
+    "order": 21,
+    "published": true
+  },
+  {
+    "name": "Patanjali Ayurved",
+    "url": "https://www.patanjaliayurved.net",
+    "category": "Ayurveda & wellness",
+    "order": 22,
+    "published": true
+  },
+  {
+    "name": "Himalaya Wellness",
+    "url": "https://himalayawellness.in",
+    "category": "Ayurveda & wellness",
+    "order": 23,
+    "published": true
+  },
+  {
+    "name": "Kerala Ayurveda",
+    "url": "https://www.keralaayurveda.biz",
+    "category": "Ayurveda & wellness",
+    "order": 24,
+    "published": true
+  },
+  {
+    "name": "Kapiva",
+    "url": "https://kapiva.in",
+    "category": "Ayurveda & wellness",
+    "order": 25,
+    "published": true
+  },
+  {
+    "name": "Croma",
+    "url": "https://www.croma.com",
+    "category": "Electronics",
+    "order": 26,
+    "published": true
+  },
+  {
+    "name": "Reliance Digital",
+    "url": "https://www.reliancedigital.in",
+    "category": "Electronics",
+    "order": 27,
+    "published": true
+  },
+  {
+    "name": "Vijay Sales",
+    "url": "https://www.vijaysales.com",
+    "category": "Electronics",
+    "order": 28,
+    "published": true
+  },
+  {
+    "name": "boAt",
+    "url": "https://www.boat-lifestyle.com",
+    "category": "Electronics",
+    "order": 29,
+    "published": true
+  },
+  {
+    "name": "Bookswagon",
+    "url": "https://www.bookswagon.com",
+    "category": "Books",
+    "order": 30,
+    "published": true
+  },
+  {
+    "name": "Crossword",
+    "url": "https://www.crossword.in",
+    "category": "Books",
+    "order": 31,
+    "published": true
+  },
+  {
+    "name": "Sapna Online",
+    "url": "https://www.sapnaonline.com",
+    "category": "Books",
+    "order": 32,
+    "published": true
+  },
+  {
+    "name": "Amar Chitra Katha",
+    "url": "https://www.amarchitrakatha.com",
+    "category": "Books",
+    "order": 33,
+    "published": true
+  },
+  {
+    "name": "Haldiram’s",
+    "url": "https://www.haldirams.com",
+    "category": "Food & snacks",
+    "order": 34,
+    "published": true
+  },
+  {
+    "name": "Bikanervala",
+    "url": "https://www.bikanervala.com",
+    "category": "Food & snacks",
+    "order": 35,
+    "published": true
+  },
+  {
+    "name": "BigBasket",
+    "url": "https://www.bigbasket.com",
+    "category": "Food & snacks",
+    "order": 36,
+    "published": true
+  },
+  {
+    "name": "Vahdam Teas",
+    "url": "https://www.vahdamteas.in",
+    "category": "Food & snacks",
+    "order": 37,
+    "published": true
+  },
+  {
+    "name": "Anand Sweets",
+    "url": "https://www.anandsweets.in",
+    "category": "Food & snacks",
+    "order": 38,
+    "published": true
+  },
+  {
+    "name": "Tanishq",
+    "url": "https://www.tanishq.co.in",
+    "category": "Jewellery",
+    "order": 39,
+    "published": true
+  },
+  {
+    "name": "CaratLane",
+    "url": "https://www.caratlane.com",
+    "category": "Jewellery",
+    "order": 40,
+    "published": true
+  },
+  {
+    "name": "GIVA",
+    "url": "https://www.giva.co",
+    "category": "Jewellery",
+    "order": 41,
+    "published": true
+  },
+  {
+    "name": "Voylla",
+    "url": "https://www.voylla.com",
+    "category": "Jewellery",
+    "order": 42,
+    "published": true
+  },
+  {
+    "name": "Pepperfry",
+    "url": "https://www.pepperfry.com",
+    "category": "Home & decor",
+    "order": 43,
+    "published": true
+  },
+  {
+    "name": "Jaypore",
+    "url": "https://www.jaypore.com",
+    "category": "Home & decor",
+    "order": 44,
+    "published": true
+  },
+  {
+    "name": "Okhai",
+    "url": "https://okhai.org",
+    "category": "Home & decor",
+    "order": 45,
+    "published": true
+  },
+  {
+    "name": "Chumbak",
+    "url": "https://www.chumbak.com",
+    "category": "Home & decor",
+    "order": 46,
+    "published": true
+  },
+  {
+    "name": "FirstCry",
+    "url": "https://www.firstcry.com",
+    "category": "Kids & baby",
+    "order": 47,
+    "published": true
+  }
+]

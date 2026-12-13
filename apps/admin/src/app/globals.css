@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-ink antialiased;
+  }
+  :focus-visible {
+    @apply outline-none ring-4 ring-teal/25;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Rich text from CMS (legal pages, blog). */
+  .prose-tr {
+    @apply max-w-none text-[15px] leading-7 text-ink-soft;
+  }
+  .prose-tr h2 {
+    @apply mb-2 mt-8 text-xl font-bold text-navy;
+  }
+  .prose-tr h3 {
+    @apply mb-2 mt-6 text-lg font-semibold text-navy;
+  }
+  .prose-tr p {
+    @apply mb-4;
+  }
+  .prose-tr ul {
+    @apply mb-4 list-disc space-y-1 pl-6;
+  }
+  .prose-tr ol {
+    @apply mb-4 list-decimal space-y-1 pl-6;
+  }
+  .prose-tr a {
+    @apply font-medium text-teal underline underline-offset-2;
+  }
+  .section {
+    @apply py-12 sm:py-16 lg:py-20;
+  }
+  .eyebrow {
+    @apply text-sm font-semibold uppercase tracking-[0.14em] text-teal;
+  }
+}
+
+/* TipTap editor (policies, rich text sections). */
+@layer components {
+  .rte-content {
+    min-height: inherit;
+  }
+  .ProseMirror {
+    @apply min-h-[200px] text-[16px];
+    overflow-wrap: anywhere;
+  }
+  /* Wide tables scroll inside the editor instead of stretching the page on phones. */
+  .prose-tr .tableWrapper {
+    @apply max-w-full overflow-x-auto;
+  }
+  .ProseMirror p.is-editor-empty:first-child::before {
+    content: 'Start typing…';
+    @apply pointer-events-none float-left h-0 text-ink-mute;
+  }
+  .prose-tr table {
+    @apply my-4 w-full border-collapse text-[15px];
+  }
+  .prose-tr th,
+  .prose-tr td {
+    @apply border border-line px-3 py-2 align-top;
+  }
+  .prose-tr th {
+    @apply bg-surface font-semibold text-navy;
+  }
+  .prose-tr .selectedCell {
+    @apply bg-teal-50;
+  }
+}

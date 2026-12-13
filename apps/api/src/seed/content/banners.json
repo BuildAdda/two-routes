@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Festive shopping from India, delivered to 190+ countries",
+    "subtitle": "Kurtas, sweets, gifts and more from any Indian store. Your free Indian address is ready in a minute.",
+    "ctaText": "Get my free address",
+    "ctaUrl": "/signup",
+    "imageDesktop": "media:banners/banners-home-hero-festive-shopping-desktop.webp",
+    "imageMobile": "media:banners/banners-home-hero-festive-shopping-mobile.webp",
+    "placement": "home_hero",
+    "order": 0,
+    "autoScrollSec": 6,
+    "active": true
+  },
+  {
+    "title": "Save up to 70% by combining your parcels",
+    "subtitle": "Many orders, one box, one lower shipping bill. See the price before and after combining.",
+    "ctaText": "Check rates",
+    "ctaUrl": "/rates",
+    "imageDesktop": "media:banners/banners-home-hero-consolidation-save-desktop.webp",
+    "imageMobile": "media:banners/banners-home-hero-consolidation-save-mobile.webp",
+    "placement": "home_hero",
+    "order": 1,
+    "autoScrollSec": 6,
+    "active": true
+  },
+  {
+    "title": "30 days of free storage for every parcel",
+    "subtitle": "Shop at your own pace. We keep your parcels safe until you are ready to ship.",
+    "ctaText": "How it works",
+    "ctaUrl": "/how-it-works",
+    "imageDesktop": "media:banners/banners-home-hero-free-storage-desktop.webp",
+    "imageMobile": "media:banners/banners-home-hero-free-storage-mobile.webp",
+    "placement": "home_hero",
+    "order": 2,
+    "autoScrollSec": 6,
+    "active": true
+  },
+  {
+    "title": "Pay in ₹ or $, your choice",
+    "subtitle": "Secure checkout with cards, UPI and net banking. Live exchange rate shown before you pay.",
+    "ctaText": "Sign up free",
+    "ctaUrl": "/signup",
+    "imageDesktop": "media:banners/banners-home-hero-pay-inr-usd-desktop.webp",
+    "imageMobile": "media:banners/banners-home-hero-pay-inr-usd-mobile.webp",
+    "placement": "home_hero",
+    "order": 3,
+    "autoScrollSec": 6,
+    "active": true
+  },
+  {
+    "title": "Tip: combine parcels before you ship",
+    "subtitle": "Wait for all your orders within your 30 free days, then ship them in one box to save more.",
+    "ctaText": "Create a shipment",
+    "ctaUrl": "/account/ship",
+    "imageDesktop": "media:banners/banners-dashboard-combine-tip-desktop.webp",
+    "imageMobile": "media:banners/banners-dashboard-combine-tip-mobile.webp",
+    "placement": "dashboard",
+    "order": 0,
+    "autoScrollSec": 0,
+    "active": true
+  }
+]

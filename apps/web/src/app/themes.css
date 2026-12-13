@@ -1,0 +1,334 @@
+/*
+ * Festival themes (Admin → Menus, Branding & SEO → Festival theme).
+ * Every rule is scoped to html[data-theme], set by the server for first paint and re-checked in the browser
+ * (ThemeBoot). Default theme = no attribute = none of this applies and no theme image is downloaded.
+ * All decorations are absolutely positioned pseudo-elements: pointer-events:none, never in the
+ * accessibility tree, no layout shift. Art: /themes/*.svg (copies of code/assets/media/themes, see
+ * apps/web/scripts/sync-theme-art.mjs). Moving effects live in components/theme/ThemeLayer.tsx.
+ *
+ * z-index: hero decorations 1–2 (inside the hero) < announce 30 < header 40 < chat 45 < cookie 50 < menu 60 < dialogs 70.
+ */
+
+/* ---------------------------------------------------------------- shared hooks */
+.theme-fx {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+/* Square over the logo mark (left end of an image logo); decorations hang off its top-left corner. */
+.logo-slot {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  aspect-ratio: 1 / 1;
+  pointer-events: none;
+}
+
+/* ---------------------------------------------------------------- accents (AA on white and #f7f9fc) */
+html[data-theme='winter'] {
+  --theme-eyebrow: #1d4ed8;
+  --theme-line: linear-gradient(90deg, #8ec0f5, #e3f0ff 50%, #8ec0f5);
+}
+html[data-theme='christmas'] {
+  --theme-eyebrow: #b91c1c;
+  --theme-line: linear-gradient(90deg, #c62828, #f19d37 50%, #0d8b7e);
+}
+html[data-theme='diwali'] {
+  --theme-eyebrow: #b45309;
+  --theme-line: linear-gradient(90deg, #d9831c, #ffd27a 50%, #d9831c);
+}
+html[data-theme='holi'] {
+  --theme-eyebrow: #be185d;
+  --theme-line: linear-gradient(90deg, #ff4fa0, #ffc93c 25%, #22c3a6 50%, #4f8cff 75%, #9b6bff);
+}
+html[data-theme='rakhi'] {
+  --theme-eyebrow: #be123c;
+  --theme-line: linear-gradient(90deg, #c81e4a, #f5b942 50%, #c81e4a);
+}
+html[data-theme='halloween'] {
+  --theme-eyebrow: #c2410c;
+  --theme-line: linear-gradient(90deg, #f19d37, #7c3aed 50%, #f19d37);
+}
+
+html[data-theme] .eyebrow:not(.text-orange) {
+  color: var(--theme-eyebrow);
+}
+/* Thin festive line on top of the sticky header and under the announcement bar. */
+html[data-theme] [data-site-header]::before,
+html[data-theme] [data-announce]::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--theme-line);
+  pointer-events: none;
+}
+html[data-theme] [data-site-header]::before {
+  top: 0;
+}
+html[data-theme] [data-announce]::after {
+  bottom: 0;
+}
+
+/* ---------------------------------------------------------------- logo decoration */
+html[data-theme-logo] .logo-slot::before {
+  content: '';
+  position: absolute;
+  background: no-repeat center / contain;
+  pointer-events: none;
+}
+html[data-theme='christmas'][data-theme-logo] .logo-slot::before {
+  background-image: url('/themes/themes-christmas-santa-hat.svg');
+  width: 86%;
+  aspect-ratio: 48 / 40;
+  left: -27%;
+  top: -31%;
+  transform: rotate(-22deg);
+}
+html[data-theme='winter'][data-theme-logo] .logo-slot::before {
+  background-image: url('/themes/themes-winter-snowflake.svg');
+  width: 48%;
+  aspect-ratio: 1;
+  left: -18%;
+  top: -18%;
+}
+html[data-theme='diwali'][data-theme-logo] .logo-slot::before {
+  background-image: url('/themes/themes-diwali-diya.svg');
+  width: 56%;
+  aspect-ratio: 1;
+  left: -22%;
+  top: -27%;
+}
+html[data-theme='holi'][data-theme-logo] .logo-slot::before {
+  background-image: url('/themes/themes-holi-colour-dots.svg');
+  width: 52%;
+  aspect-ratio: 1;
+  left: -20%;
+  top: -20%;
+}
+html[data-theme='rakhi'][data-theme-logo] .logo-slot::before {
+  background-image: url('/themes/themes-rakhi-flower.svg');
+  width: 54%;
+  aspect-ratio: 1;
+  left: -20%;
+  top: -22%;
+}
+html[data-theme='halloween'][data-theme-logo] .logo-slot::before {
+  background-image: url('/themes/themes-halloween-pumpkin.svg');
+  width: 56%;
+  aspect-ratio: 40 / 36;
+  left: -22%;
+  top: -26%;
+}
+
+/* ---------------------------------------------------------------- home hero (still decorations)
+ * Phones/tablets: the hero's bottom corners (beside the slide dots, below the buttons).
+ * Desktop (lg): the calculator card overlaps the hero bottom, so decorations sit at the right, above it. */
+html[data-theme] [data-theme-scope='home'] [data-hero]::after,
+html[data-theme='rakhi'] [data-theme-scope='home'] [data-hero]::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  background-repeat: no-repeat;
+}
+
+html[data-theme='winter'] [data-theme-scope='home'] [data-hero]::after {
+  background-image:
+    url('/themes/themes-winter-snowflake.svg'), url('/themes/themes-winter-snowflake.svg'),
+    url('/themes/themes-winter-snowflake.svg');
+  background-size: 22px, 14px, 18px;
+  background-position:
+    left 14px bottom 16px,
+    left 42px bottom 34px,
+    right 16px bottom 18px;
+}
+html[data-theme='christmas'] [data-theme-scope='home'] [data-hero]::after {
+  background-image: url('/themes/themes-christmas-holly.svg'), url('/themes/themes-christmas-holly.svg');
+  background-size: 56px auto;
+  background-position:
+    left 6px bottom 12px,
+    right 6px bottom 12px;
+}
+html[data-theme='diwali'] [data-theme-scope='home'] [data-hero]::after {
+  background-image:
+    url('/themes/themes-diwali-diya.svg'), url('/themes/themes-diwali-diya.svg'),
+    url('/themes/themes-diwali-diya.svg'), url('/themes/themes-diwali-diya.svg');
+  background-size: 36px, 28px, 28px, 36px;
+  background-position:
+    left 8px bottom 10px,
+    left 42px bottom 10px,
+    right 42px bottom 10px,
+    right 8px bottom 10px;
+}
+html[data-theme='holi'] [data-theme-scope='home'] [data-hero]::after {
+  background-image: url('/themes/themes-holi-splash.svg'), url('/themes/themes-holi-splash.svg');
+  background-size: 112px auto;
+  background-position:
+    left -26px bottom -14px,
+    right -26px bottom -14px;
+  opacity: 0.6;
+}
+html[data-theme='rakhi'] [data-theme-scope='home'] [data-hero]::before {
+  /* thread along the top edge of the hero */
+  bottom: auto;
+  height: 10px;
+  background: url('/themes/themes-rakhi-thread.svg') repeat-x 0 0 / 40px 10px;
+}
+html[data-theme='rakhi'] [data-theme-scope='home'] [data-hero]::after {
+  background-image:
+    url('/themes/themes-rakhi-flower.svg'), url('/themes/themes-rakhi-flower.svg'),
+    url('/themes/themes-rakhi-flower.svg');
+  background-size: 30px, 22px, 30px;
+  background-position:
+    left 10px bottom 14px,
+    left 40px bottom 12px,
+    right 10px bottom 14px;
+}
+html[data-theme='halloween'] [data-theme-scope='home'] [data-hero]::after {
+  background-image:
+    url('/themes/themes-halloween-pumpkin.svg'), url('/themes/themes-halloween-pumpkin.svg'),
+    url('/themes/themes-halloween-pumpkin.svg');
+  background-size:
+    40px auto,
+    28px auto,
+    36px auto;
+  background-position:
+    left 8px bottom 10px,
+    left 46px bottom 10px,
+    right 8px bottom 10px;
+}
+
+@media (min-width: 1024px) {
+  html[data-theme='winter'] [data-theme-scope='home'] [data-hero]::after {
+    background-size: 26px, 16px, 20px;
+    background-position:
+      right 74px bottom 70px,
+      right 50px bottom 104px,
+      right 26px bottom 66px;
+  }
+  html[data-theme='christmas'] [data-theme-scope='home'] [data-hero]::after {
+    background-image: url('/themes/themes-christmas-holly.svg');
+    background-size: 72px auto;
+    background-position: right 20px bottom 62px;
+  }
+  html[data-theme='diwali'] [data-theme-scope='home'] [data-hero]::after {
+    background-size: 40px, 32px, 32px, 40px;
+    background-position:
+      right 140px bottom 58px,
+      right 102px bottom 58px,
+      right 64px bottom 58px,
+      right 20px bottom 58px;
+  }
+  html[data-theme='holi'] [data-theme-scope='home'] [data-hero]::after {
+    background-image: url('/themes/themes-holi-splash.svg');
+    background-size: 140px auto;
+    background-position: right -30px bottom 40px;
+  }
+  html[data-theme='rakhi'] [data-theme-scope='home'] [data-hero]::after {
+    background-size: 34px, 24px, 34px;
+    background-position:
+      right 96px bottom 62px,
+      right 66px bottom 60px,
+      right 22px bottom 62px;
+  }
+  html[data-theme='halloween'] [data-theme-scope='home'] [data-hero]::after {
+    background-size:
+      46px auto,
+      32px auto,
+      40px auto;
+    background-position:
+      right 112px bottom 58px,
+      right 72px bottom 58px,
+      right 22px bottom 58px;
+  }
+}
+
+/* ---------------------------------------------------------------- footer top edge */
+html[data-theme] footer[data-theme-slot]::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  pointer-events: none;
+  background-repeat: no-repeat;
+}
+html[data-theme='winter'] footer[data-theme-slot]::before,
+html[data-theme='christmas'] footer[data-theme-slot]::before {
+  height: 14px;
+  background: url('/themes/themes-winter-snowdrift.svg') repeat-x 0 0 / 240px 14px;
+}
+html[data-theme='diwali'] footer[data-theme-slot]::before {
+  top: 4px;
+  height: 28px;
+  background-image:
+    url('/themes/themes-diwali-diya.svg'), url('/themes/themes-diwali-diya.svg'),
+    url('/themes/themes-diwali-diya.svg'), url('/themes/themes-diwali-diya.svg'),
+    url('/themes/themes-diwali-diya.svg'), url('/themes/themes-diwali-diya.svg'),
+    url('/themes/themes-diwali-diya.svg');
+  background-size: 28px;
+  background-position:
+    4% 0,
+    19% 0,
+    34% 0,
+    50% 0,
+    66% 0,
+    81% 0,
+    96% 0;
+}
+html[data-theme='holi'] footer[data-theme-slot]::before {
+  top: 6px;
+  height: 12px;
+  background: url('/themes/themes-holi-band.svg') repeat-x 0 0 / 120px 12px;
+}
+html[data-theme='rakhi'] footer[data-theme-slot]::before {
+  top: 2px;
+  height: 30px;
+  background-image: url('/themes/themes-rakhi-flower.svg'), url('/themes/themes-rakhi-thread.svg');
+  background-size:
+    28px,
+    40px 10px;
+  background-repeat: no-repeat, repeat-x;
+  background-position:
+    50% 0,
+    0 9px;
+}
+html[data-theme='halloween'] footer[data-theme-slot]::before {
+  top: 4px;
+  height: 28px;
+  background-image:
+    url('/themes/themes-halloween-pumpkin.svg'), url('/themes/themes-halloween-pumpkin.svg'),
+    url('/themes/themes-halloween-pumpkin.svg');
+  background-size:
+    28px auto,
+    22px auto,
+    28px auto;
+  background-position:
+    8% 0,
+    50% 4px,
+    92% 0;
+}
+
+/* ---------------------------------------------------------------- gentle diya flicker (effects on, motion allowed) */
+@media (prefers-reduced-motion: no-preference) {
+  html[data-theme='diwali'][data-theme-fx='on'] [data-theme-scope='home'] [data-hero]::after,
+  html[data-theme='diwali'][data-theme-fx='on'] footer[data-theme-slot]::before {
+    animation: theme-diya-glow 2.4s ease-in-out infinite;
+  }
+}
+@keyframes theme-diya-glow {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}

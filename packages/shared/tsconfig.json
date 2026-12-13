@@ -1,0 +1,4 @@
+{
+  "extends": "@tworoutes/config/tsconfig.base.json",
+  "include": ["src"]
+}

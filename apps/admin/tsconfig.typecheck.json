@@ -1,0 +1,7 @@
+{
+  // Standalone typecheck: excludes .next/types, which `next build` rewrites while it runs
+  // (running both in parallel under turbo made tsc read half-written files). `next build`
+  // still type-checks the generated route types itself.
+  "extends": "./tsconfig.json",
+  "include": ["next-env.d.ts", "src/**/*.ts", "src/**/*.tsx"]
+}

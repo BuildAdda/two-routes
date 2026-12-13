@@ -1,0 +1,25 @@
+{
+  "logo": { "url": "media:brand/brand-logo-primary.svg", "alt": "TwoRoutes logo", "width": 220, "height": 48 },
+  "logoLight": { "url": "media:brand/brand-logo-light.svg", "alt": "TwoRoutes logo", "width": 220, "height": 48 },
+  "favicon": "media:brand/brand-favicon.svg",
+  "ogDefault": { "url": "media:brand/brand-og-default.png", "alt": "TwoRoutes — Shop from India, ship worldwide", "width": 1200, "height": 630 },
+  "defaultTitle": "TwoRoutes — Shop from India, ship worldwide",
+  "titleTemplate": "%s | TwoRoutes",
+  "defaultDescription": "Get a free Indian address, shop any Indian store and we combine and ship your parcels worldwide. 30 days free storage. Pay in ₹ or $.",
+  "keywords": [
+    "shop from India",
+    "ship from India",
+    "Indian address for shopping",
+    "parcel forwarding India",
+    "international shipping from India",
+    "courier from India to USA",
+    "courier from India to UK",
+    "send gifts from India",
+    "Indian virtual address",
+    "package forwarding India"
+  ],
+  "announcement": { "enabled": false, "text": "Festival cut-off dates: order early to get your gifts on time.", "href": "/blog/send-diwali-gifts-abroad-from-india", "tone": "orange" },
+  "businessHours": "Monday to Saturday, 10:00–18:00 IST",
+  "verification": {},
+  "theme": { "key": "default" }
+}

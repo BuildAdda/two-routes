@@ -1,0 +1,1235 @@
+[
+  {
+    "slug": "home",
+    "kind": "system",
+    "title": "Shop from India, ship worldwide",
+    "intro": "Your own Indian address. Shop any Indian store and we ship your parcels to you abroad.",
+    "seo": {
+      "title": "TwoRoutes: Shop from India & Ship Worldwide",
+      "description": "Get a free Indian address, shop any Indian store and ship worldwide. 30 days free storage, combine parcels to save up to 70%, pay in ₹ or $.",
+      "ogImage": "media:brand/brand-og-default.png",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "hero-slider",
+        "type": "bannerSlider",
+        "placement": "home_hero",
+        "fallbackHeading": "Shop from India. Ship worldwide.",
+        "fallbackText": "Your own Indian address. We receive, combine and ship your parcels to you abroad."
+      },
+      {
+        "id": "quick-price",
+        "type": "calculator",
+        "anchor": "calculator",
+        "heading": "Check your shipping price in seconds",
+        "compact": true
+      },
+      {
+        "id": "how-steps",
+        "type": "steps",
+        "anchor": "how-it-works",
+        "eyebrow": "How it works",
+        "heading": "From an Indian store to your door in 4 steps",
+        "intro": "No Indian bank account or local friend needed. We do the receiving, packing and paperwork for you.",
+        "layout": "grid",
+        "items": [
+          {
+            "title": "Sign up free",
+            "text": "Create your account and get a personal Indian address with your own Suite ID in under a minute.",
+            "image": {
+              "url": "media:how-it-works/how-it-works-step-signup.webp",
+              "alt": "Phone showing a new TwoRoutes account with an Indian address and Suite ID",
+              "width": 1200,
+              "height": 900
+            }
+          },
+          {
+            "title": "Shop any Indian store",
+            "text": "Use your TwoRoutes address at checkout on Indian websites. Always add your Suite ID so we know it is yours.",
+            "image": {
+              "url": "media:how-it-works/how-it-works-step-shop.webp",
+              "alt": "Shopping bag and online store cart with items from India",
+              "width": 1200,
+              "height": 900
+            }
+          },
+          {
+            "title": "We receive and combine",
+            "text": "We photograph, weigh and store your parcels free for 30 days, then pack them into one box to save on shipping.",
+            "image": {
+              "url": "media:how-it-works/how-it-works-step-receive.webp",
+              "alt": "Warehouse shelf with parcels being photographed and weighed",
+              "width": 1200,
+              "height": 900
+            }
+          },
+          {
+            "title": "Ship and track",
+            "text": "Choose Express, Standard or Economy, pay in ₹ or $, and track your box to your door abroad.",
+            "image": {
+              "url": "media:how-it-works/how-it-works-step-track.webp",
+              "alt": "Delivery box travelling along a route to a house abroad",
+              "width": 1200,
+              "height": 900
+            }
+          }
+        ],
+        "cta": {
+          "label": "See the full process",
+          "href": "/how-it-works"
+        },
+        "howToSchema": false
+      },
+      {
+        "id": "your-address",
+        "type": "imageText",
+        "eyebrow": "Your Indian address",
+        "heading": "A real Indian delivery address, just for you",
+        "html": "<p>When you sign up you get a personal address at our warehouse in India with a unique <strong>Suite ID</strong> (for example TR10001). Paste it into any Indian online store as your delivery address.</p><ul><li>Free to sign up, no monthly fee</li><li>Works with marketplaces, brand websites and small Indian sellers</li><li>We tell you by email and WhatsApp the moment a parcel arrives</li></ul>",
+        "image": {
+          "url": "media:home/home-address-suite-card.webp",
+          "alt": "Address card showing a TwoRoutes Indian warehouse address with a personal Suite ID",
+          "width": 1200,
+          "height": 900
+        },
+        "imageSide": "right",
+        "cta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        }
+      },
+      {
+        "id": "services",
+        "type": "cards",
+        "eyebrow": "Services",
+        "heading": "Everything you need to get your India shopping home",
+        "tone": "surface",
+        "items": [
+          {
+            "id": "shop-and-ship",
+            "title": "Shop & Ship",
+            "text": "Buy from any Indian online store with your personal address. We receive, check and store every order.",
+            "image": {
+              "url": "media:services/services-card-shop-and-ship.webp",
+              "alt": "Parcels from Indian stores arriving at the TwoRoutes address",
+              "width": 1200,
+              "height": 800
+            },
+            "points": [],
+            "link": {
+              "label": "Learn more",
+              "href": "/services#shop-and-ship"
+            }
+          },
+          {
+            "id": "consolidation",
+            "title": "Parcel consolidation",
+            "text": "Several orders? We combine them into one box and remove extra packaging, so you pay for one shipment.",
+            "image": {
+              "url": "media:services/services-card-consolidation.webp",
+              "alt": "Three small parcels being combined into one larger box",
+              "width": 1200,
+              "height": 800
+            },
+            "points": [],
+            "link": {
+              "label": "Learn more",
+              "href": "/services#consolidation"
+            }
+          },
+          {
+            "id": "gifts",
+            "title": "Gifts & festivals",
+            "text": "Send clothes, packed sweets, books and gifts to family abroad for Diwali, Rakhi, Eid, Christmas and weddings.",
+            "image": {
+              "url": "media:services/services-card-gifts.webp",
+              "alt": "Gift box with ribbon and festive lights ready to ship abroad",
+              "width": 1200,
+              "height": 800
+            },
+            "points": [],
+            "link": {
+              "label": "Learn more",
+              "href": "/services#gifts"
+            }
+          },
+          {
+            "id": "storage",
+            "title": "30 days free storage",
+            "text": "Take your time. Your parcels wait safely in your locker for 30 days at no cost while your other orders arrive.",
+            "image": {
+              "url": "media:services/services-card-storage.webp",
+              "alt": "Secure storage locker with labelled parcels and a 30-day calendar",
+              "width": 1200,
+              "height": 800
+            },
+            "points": [],
+            "link": {
+              "label": "Learn more",
+              "href": "/services#storage"
+            }
+          }
+        ],
+        "serviceSchema": false
+      },
+      {
+        "id": "why-us",
+        "type": "features",
+        "eyebrow": "Why TwoRoutes",
+        "heading": "Why shoppers abroad choose TwoRoutes",
+        "tone": "dark",
+        "columns": 4,
+        "items": [
+          {
+            "icon": "address",
+            "title": "Free Indian address",
+            "text": "No sign-up fee and no monthly charges. You only pay when you ship."
+          },
+          {
+            "icon": "storage",
+            "title": "30 days free storage",
+            "text": "Collect all your orders first, then ship them together."
+          },
+          {
+            "icon": "package",
+            "title": "Save up to 70%",
+            "text": "Combining parcels and removing extra packaging cuts your shipping bill."
+          },
+          {
+            "icon": "camera",
+            "title": "Photos of every parcel",
+            "text": "See what arrived before you pay for shipping."
+          },
+          {
+            "icon": "wallet",
+            "title": "Pay in ₹ or $",
+            "text": "Secure payments by card, UPI or net banking through Razorpay."
+          },
+          {
+            "icon": "truck",
+            "title": "Express, Standard or Economy",
+            "text": "Pick the speed and price that suits each shipment."
+          },
+          {
+            "icon": "chat",
+            "title": "Help on WhatsApp",
+            "text": "Chat with real people on WhatsApp, email or live chat."
+          },
+          {
+            "icon": "shield",
+            "title": "No hidden charges",
+            "text": "Every fee is shown before you pay. Duties are estimated up front."
+          }
+        ],
+        "cta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        }
+      },
+      {
+        "id": "stores",
+        "type": "storeGrid",
+        "eyebrow": "Popular stores",
+        "heading": "Shop from India's favourite stores",
+        "limit": 12,
+        "showFilter": false,
+        "cta": {
+          "label": "See all stores",
+          "href": "/stores"
+        }
+      },
+      {
+        "id": "numbers",
+        "type": "stats",
+        "heading": "Shipping from India, made simple",
+        "items": [
+          {
+            "value": "190+",
+            "label": "Countries you can ship to"
+          },
+          {
+            "value": "30 days",
+            "label": "Free storage for every parcel"
+          },
+          {
+            "value": "Up to 70%",
+            "label": "Saved by combining parcels"
+          },
+          {
+            "value": "3",
+            "label": "Shipping speeds to choose from"
+          }
+        ]
+      },
+      {
+        "id": "destinations",
+        "type": "countryGrid",
+        "eyebrow": "Where we ship",
+        "heading": "Popular destinations",
+        "intro": "See delivery times, customs tips and prices for your country.",
+        "countries": [
+          "US",
+          "GB",
+          "AE",
+          "CA",
+          "AU",
+          "SG",
+          "DE",
+          "NZ"
+        ],
+        "limit": 8,
+        "cta": {
+          "label": "All countries",
+          "href": "/ship-to"
+        }
+      },
+      {
+        "id": "reviews",
+        "type": "testimonials",
+        "visible": false,
+        "heading": "What our customers say",
+        "items": [
+          {
+            "quote": "I ordered kurtas from three different Indian websites and TwoRoutes sent them in one box. Much cheaper than shipping each one.",
+            "name": "Sample customer",
+            "place": "New Jersey, USA",
+            "rating": 5
+          },
+          {
+            "quote": "The parcel photos gave me peace of mind, and the WhatsApp updates meant I always knew where my box was.",
+            "name": "Sample customer",
+            "place": "London, UK",
+            "rating": 5
+          },
+          {
+            "quote": "Sent Diwali sweets and gifts to my parents in Dubai. Packed well and arrived in time for the festival.",
+            "name": "Sample customer",
+            "place": "Dubai, UAE",
+            "rating": 5
+          }
+        ]
+      },
+      {
+        "id": "faqs",
+        "type": "faqList",
+        "heading": "Questions? We have answers",
+        "categories": [],
+        "limit": 6,
+        "searchable": false,
+        "faqSchema": true
+      },
+      {
+        "id": "final-cta",
+        "type": "cta",
+        "heading": "Your Indian address is one minute away",
+        "text": "Sign up free, start shopping today and ship when you are ready.",
+        "primaryCta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        },
+        "secondaryCta": {
+          "label": "Check shipping rates",
+          "href": "/rates"
+        },
+        "tone": "orange"
+      }
+    ]
+  },
+  {
+    "slug": "how-it-works",
+    "kind": "system",
+    "title": "How TwoRoutes works",
+    "intro": "From an Indian online store to your door abroad in five simple steps.",
+    "heroImage": {
+      "url": "media:how-it-works/how-it-works-step-shop.webp",
+      "alt": "Shopping bag and online store cart with items from India",
+      "width": 1200,
+      "height": 900
+    },
+    "seo": {
+      "title": "How to Shop from India & Ship Abroad",
+      "description": "Sign up free, shop Indian stores with your TwoRoutes address and we receive, combine and ship your parcels worldwide. See the 5 easy steps.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "steps",
+        "type": "steps",
+        "heading": "Five steps from India to your door",
+        "intro": "Most customers finish step 1 in under a minute. You only pay when you ship.",
+        "layout": "timeline",
+        "howToSchema": true,
+        "items": [
+          {
+            "title": "Sign up and get your Indian address",
+            "text": "Create a free account. You instantly get a personal Indian address with your own Suite ID (for example TR10001). Find it any time under \"My Indian Address\" in your account.",
+            "image": {
+              "url": "media:how-it-works/how-it-works-step-signup.webp",
+              "alt": "Phone showing a new TwoRoutes account with an Indian address and Suite ID",
+              "width": 1200,
+              "height": 900
+            }
+          },
+          {
+            "title": "Shop at any Indian online store",
+            "text": "Use your TwoRoutes address as the delivery address and always include your Suite ID. Tip: add the tracking number under \"Expected parcels\" so we can match it even faster.",
+            "image": {
+              "url": "media:how-it-works/how-it-works-step-shop.webp",
+              "alt": "Shopping bag and online store cart with items from India",
+              "width": 1200,
+              "height": 900
+            }
+          },
+          {
+            "title": "We receive, photograph and store",
+            "text": "When your parcel arrives we weigh and measure it, take photos and place it in your locker. You get an alert by email and WhatsApp. Storage is free for 30 days.",
+            "image": {
+              "url": "media:how-it-works/how-it-works-step-receive.webp",
+              "alt": "Warehouse shelf with parcels being photographed and weighed",
+              "width": 1200,
+              "height": 900
+            }
+          },
+          {
+            "title": "Create a shipment and pay",
+            "text": "Select the parcels to send, choose Express, Standard or Economy, fill in the simple customs form and pay in ₹ or $. Combining parcels into one box usually saves a lot.",
+            "image": {
+              "url": "media:how-it-works/how-it-works-step-ship.webp",
+              "alt": "Parcels packed into one box with a shipping label and payment confirmation",
+              "width": 1200,
+              "height": 900
+            }
+          },
+          {
+            "title": "Track until delivery",
+            "text": "We pack your box carefully and hand it to our courier partner. Follow every step on the tracking page until it reaches your door.",
+            "image": {
+              "url": "media:how-it-works/how-it-works-step-track.webp",
+              "alt": "Delivery box travelling along a route to a house abroad",
+              "width": 1200,
+              "height": 900
+            }
+          }
+        ],
+        "cta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        }
+      },
+      {
+        "id": "tips",
+        "type": "features",
+        "eyebrow": "Good to know",
+        "heading": "Tips for a smooth first shipment",
+        "tone": "surface",
+        "columns": 3,
+        "items": [
+          {
+            "icon": "tag",
+            "title": "Always add your Suite ID",
+            "text": "Put it in address line 1 or next to your name so we can match the parcel to you straight away."
+          },
+          {
+            "icon": "check",
+            "title": "Pre-alert your parcels",
+            "text": "Add the store and tracking number under \"Expected parcels\". It speeds up check-in."
+          },
+          {
+            "icon": "shield",
+            "title": "Check restricted items first",
+            "text": "Some items cannot fly or are restricted in your country. See the prohibited items list before you buy."
+          },
+          {
+            "icon": "box",
+            "title": "Wait, then combine",
+            "text": "Let all your orders arrive within your 30 free days, then ship them together for the best price."
+          },
+          {
+            "icon": "tag",
+            "title": "Keep invoices handy",
+            "text": "Store invoices help us fill the customs form correctly and help your parcel clear customs faster."
+          },
+          {
+            "icon": "support",
+            "title": "Indian phone number?",
+            "text": "Some stores ask for an Indian mobile number. Use the number shown with your TwoRoutes address."
+          }
+        ]
+      },
+      {
+        "id": "faqs",
+        "type": "faqList",
+        "heading": "Questions about getting started",
+        "categories": [
+          "Getting started",
+          "Shipping & delivery"
+        ],
+        "limit": 8,
+        "searchable": false,
+        "faqSchema": true
+      },
+      {
+        "id": "cta",
+        "type": "cta",
+        "heading": "Ready to shop from India?",
+        "text": "Get your free Indian address now. It takes less than a minute.",
+        "primaryCta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        },
+        "secondaryCta": {
+          "label": "Check shipping rates",
+          "href": "/rates"
+        },
+        "tone": "dark"
+      }
+    ]
+  },
+  {
+    "slug": "services",
+    "kind": "system",
+    "title": "Our services",
+    "intro": "Simple, transparent shipping from India to the world.",
+    "seo": {
+      "title": "Shop & Ship, Consolidation & Gift Shipping",
+      "description": "Personal Indian address, parcel consolidation to save on shipping, 30 days free storage and gift delivery from India to 190+ countries.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "services",
+        "type": "cards",
+        "heading": "What we do for you",
+        "intro": "One account covers everything: your Indian address, your locker, packing, customs paperwork and delivery.",
+        "tone": "light",
+        "serviceSchema": true,
+        "items": [
+          {
+            "id": "shop-and-ship",
+            "title": "Shop & Ship",
+            "text": "Buy from any Indian online store using your personal TwoRoutes address. We receive your orders, check the outside of every parcel, take photos and keep everything safe in your locker until you are ready to ship.",
+            "image": {
+              "url": "media:services/services-card-shop-and-ship.webp",
+              "alt": "Parcels from Indian stores arriving at the TwoRoutes address",
+              "width": 1200,
+              "height": 800
+            },
+            "points": [
+              "Personal Indian address with Suite ID",
+              "Email and WhatsApp alert for every arrival",
+              "Photos and weight of every parcel",
+              "Works with marketplaces and brand websites"
+            ],
+            "link": {
+              "label": "Get my free Indian address",
+              "href": "/signup"
+            }
+          },
+          {
+            "id": "consolidation",
+            "title": "Parcel consolidation",
+            "text": "Waiting for several orders? We combine them into one sturdy box and remove bulky store packaging when it is safe to do so. You pay for one shipment instead of many and see the price before and after combining.",
+            "image": {
+              "url": "media:services/services-card-consolidation.webp",
+              "alt": "Three small parcels being combined into one larger box",
+              "width": 1200,
+              "height": 800
+            },
+            "points": [
+              "Save up to 70% on shipping",
+              "Price shown before and after combining",
+              "Repacking and extra protection on request",
+              "Fragile items wrapped with care"
+            ],
+            "link": {
+              "label": "Check shipping rates",
+              "href": "/rates"
+            }
+          },
+          {
+            "id": "gifts",
+            "title": "Gifts & festivals",
+            "text": "Send clothes, packed sweets, books, puja items and gifts to family and friends abroad for Diwali, Rakhi, Eid, Christmas, birthdays and weddings. We help you describe items correctly on the customs form.",
+            "image": {
+              "url": "media:services/services-card-gifts.webp",
+              "alt": "Gift box with ribbon and festive lights ready to ship abroad",
+              "width": 1200,
+              "height": 800
+            },
+            "points": [
+              "Express delivery for festival deadlines",
+              "Help with customs descriptions",
+              "Optional insurance for valuable items",
+              "Festival cut-off dates announced early"
+            ],
+            "link": {
+              "label": "See delivery times",
+              "href": "/rates"
+            }
+          },
+          {
+            "id": "storage",
+            "title": "Free storage locker",
+            "text": "Every parcel gets 30 days of free storage from the day it arrives. Shop at your own pace, then ship everything together. After 30 days a small daily storage fee applies, shown in your account.",
+            "image": {
+              "url": "media:services/services-card-storage.webp",
+              "alt": "Secure storage locker with labelled parcels and a 30-day calendar",
+              "width": 1200,
+              "height": 800
+            },
+            "points": [
+              "30 days free per parcel",
+              "Reminders before free storage ends",
+              "Secure, CCTV-monitored warehouse",
+              "Manage everything online"
+            ],
+            "link": {
+              "label": "Get my free Indian address",
+              "href": "/signup"
+            }
+          }
+        ]
+      },
+      {
+        "id": "speeds",
+        "type": "features",
+        "eyebrow": "Shipping options",
+        "heading": "Choose your speed",
+        "intro": "Delivery times are typical working days after your box leaves our warehouse. Customs checks can add time.",
+        "tone": "surface",
+        "columns": 3,
+        "items": [
+          {
+            "icon": "plane",
+            "title": "Express · 4–6 days",
+            "text": "Fastest door-to-door courier delivery with full tracking. Best for gifts and urgent orders."
+          },
+          {
+            "icon": "truck",
+            "title": "Standard · 7–10 days",
+            "text": "A good balance of price and speed with tracking to your door."
+          },
+          {
+            "icon": "money",
+            "title": "Economy · 12–15 days",
+            "text": "Lowest price for heavier boxes when you are not in a hurry."
+          }
+        ],
+        "cta": {
+          "label": "Check shipping rates",
+          "href": "/rates"
+        }
+      },
+      {
+        "id": "extras",
+        "type": "features",
+        "eyebrow": "Extras",
+        "heading": "Little things that make a big difference",
+        "tone": "light",
+        "columns": 4,
+        "items": [
+          {
+            "icon": "camera",
+            "title": "Parcel photos",
+            "text": "See every parcel as it arrives in your locker."
+          },
+          {
+            "icon": "box",
+            "title": "Repacking",
+            "text": "Smaller, lighter boxes mean lower shipping costs."
+          },
+          {
+            "icon": "shield",
+            "title": "Shipment insurance",
+            "text": "Optional cover for valuable items, chosen at checkout."
+          },
+          {
+            "icon": "tag",
+            "title": "Customs paperwork",
+            "text": "We prepare the invoice and declaration with you."
+          }
+        ]
+      },
+      {
+        "id": "cta",
+        "type": "cta",
+        "heading": "Start shopping from India today",
+        "text": "Free sign-up. Pay only when you ship.",
+        "primaryCta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        },
+        "secondaryCta": {
+          "label": "How it works",
+          "href": "/how-it-works"
+        },
+        "tone": "dark"
+      }
+    ]
+  },
+  {
+    "slug": "about",
+    "kind": "system",
+    "title": "About TwoRoutes",
+    "intro": "Bringing India closer to you, wherever you live.",
+    "heroImage": {
+      "url": "media:about/about-story-india-to-world.webp",
+      "alt": "Illustrated route from India to cities around the world",
+      "width": 1600,
+      "height": 1000
+    },
+    "seo": {
+      "title": "About Us: Shop & Ship from India to the World",
+      "description": "TwoRoutes helps Indians abroad and lovers of Indian products shop from Indian stores with a personal address, a secure warehouse and trusted couriers.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "story",
+        "type": "imageText",
+        "eyebrow": "Our story",
+        "heading": "Why we started TwoRoutes",
+        "html": "<p>Millions of Indians live abroad, and many more people around the world love Indian clothes, books, beauty products, snacks and handicrafts. Yet most Indian online stores only deliver inside India.</p><p>TwoRoutes closes that gap. We give every customer a personal Indian address, receive their orders at our warehouse, combine them to save money and ship them worldwide with trusted courier partners. Two routes, one promise: <strong>shop like you are home, receive wherever you are.</strong></p>",
+        "image": {
+          "url": "media:about/about-story-india-to-world.webp",
+          "alt": "Illustrated route from India to cities around the world",
+          "width": 1600,
+          "height": 1000
+        },
+        "imageSide": "right"
+      },
+      {
+        "id": "values",
+        "type": "features",
+        "eyebrow": "What we stand for",
+        "heading": "Our promises to you",
+        "tone": "surface",
+        "columns": 4,
+        "items": [
+          {
+            "icon": "money",
+            "title": "Honest pricing",
+            "text": "Every fee is shown before you pay. No hidden charges, ever."
+          },
+          {
+            "icon": "heart",
+            "title": "Careful handling",
+            "text": "Every parcel is photographed, weighed and stored safely."
+          },
+          {
+            "icon": "user",
+            "title": "Real people",
+            "text": "Our support team is a chat, email or WhatsApp message away."
+          },
+          {
+            "icon": "lock",
+            "title": "Your data, protected",
+            "text": "We follow Indian data protection law and never sell your data."
+          }
+        ]
+      },
+      {
+        "id": "how",
+        "type": "richText",
+        "heading": "How we work",
+        "html": "<p>Our team in India receives, checks and packs your parcels. We work with established international courier partners for Express, Standard and Economy delivery, and we help you complete the customs paperwork your country needs.</p><p>Payments are processed securely by Razorpay, a licensed Indian payment gateway. We never see or store your card details. Read more in our <a href=\"/privacy\">Privacy Policy</a> and <a href=\"/terms\">Terms &amp; Conditions</a>.</p>"
+      },
+      {
+        "id": "cta",
+        "type": "cta",
+        "heading": "Join TwoRoutes for free",
+        "text": "Your Indian address is ready in under a minute.",
+        "primaryCta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        },
+        "secondaryCta": {
+          "label": "Contact us",
+          "href": "/contact"
+        },
+        "tone": "dark"
+      }
+    ]
+  },
+  {
+    "slug": "rates",
+    "kind": "system",
+    "title": "Shipping rates & calculator",
+    "intro": "Enter your parcel details to compare Express, Standard and Economy. Switch between ₹ and $ any time.",
+    "heroImage": {
+      "url": "media:rates/rates-hero-calculator.webp",
+      "alt": "Shipping calculator with a parcel, scale and price in rupees and dollars",
+      "width": 1600,
+      "height": 900
+    },
+    "seo": {
+      "title": "Shipping Rates from India & Price Calculator",
+      "description": "Instant shipping price from India to the USA, UK, UAE, Canada, Australia and more. Compare Express, Standard and Economy in ₹ or $.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "calculator",
+        "type": "calculator",
+        "anchor": "calculator",
+        "heading": "Get an instant price",
+        "compact": false
+      },
+      {
+        "id": "how-priced",
+        "type": "features",
+        "eyebrow": "How pricing works",
+        "heading": "How your shipping price is worked out",
+        "tone": "surface",
+        "columns": 3,
+        "items": [
+          {
+            "icon": "box",
+            "title": "Volumetric weight",
+            "text": "Length × width × height in cm ÷ 5000. Large, light boxes are charged by size."
+          },
+          {
+            "icon": "package",
+            "title": "Chargeable weight",
+            "text": "The higher of actual and volumetric weight, rounded up to the next 0.5 kg."
+          },
+          {
+            "icon": "money",
+            "title": "What is included",
+            "text": "Freight, fuel surcharge, handling and GST. Import duty is paid by the receiver and shown as an estimate."
+          }
+        ]
+      },
+      {
+        "id": "example",
+        "type": "richText",
+        "heading": "A quick example",
+        "html": "<p>Your box measures 40 × 30 × 20 cm and weighs 3.2 kg.</p><ul><li>Volumetric weight = 40 × 30 × 20 ÷ 5000 = <strong>4.8 kg</strong></li><li>Actual weight = 3.2 kg</li><li>Chargeable weight = the higher one, rounded up = <strong>5 kg</strong></li></ul><p>That is why combining parcels and removing bulky store boxes saves money: a smaller box means a lower chargeable weight. Final prices are confirmed after we pack your box. If the packed box is lighter than your estimate, we refund the difference to your wallet.</p><p>Duties and taxes in your country are set by your government and paid by the receiver. Read our <a href=\"/blog/customs-duty-guide-shipping-from-india\">customs duty guide</a> and the <a href=\"/prohibited-items\">prohibited items list</a> before you buy.</p>"
+      },
+      {
+        "id": "faqs",
+        "type": "faqList",
+        "heading": "Pricing and payment questions",
+        "categories": [
+          "Pricing & payment",
+          "Customs & duties"
+        ],
+        "limit": 8,
+        "searchable": false,
+        "faqSchema": true
+      },
+      {
+        "id": "cta",
+        "type": "cta",
+        "heading": "Happy with the price?",
+        "text": "Sign up free and start shopping. You pay for shipping only when your box is ready.",
+        "primaryCta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        },
+        "tone": "orange"
+      }
+    ]
+  },
+  {
+    "slug": "contact",
+    "kind": "system",
+    "title": "Contact us",
+    "intro": "We usually reply within one working day. For the fastest help, message us on WhatsApp.",
+    "heroImage": {
+      "url": "media:contact/contact-hero-support.webp",
+      "alt": "Support agent with chat, email and WhatsApp message bubbles",
+      "width": 1600,
+      "height": 900
+    },
+    "seo": {
+      "title": "Contact Us: WhatsApp, Email & Phone Support",
+      "description": "Talk to TwoRoutes by WhatsApp, email or phone, or send us a message. We reply within one working day. Grievance Officer details inside.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "contact-info",
+        "type": "contactInfo",
+        "heading": "Reach us",
+        "showMap": true,
+        "showHours": true
+      },
+      {
+        "id": "contact-form",
+        "type": "contactForm",
+        "heading": "Send us a message",
+        "intro": "Tell us your Suite ID if you have one, so we can help faster."
+      },
+      {
+        "id": "grievance",
+        "type": "richText",
+        "anchor": "grievance-officer",
+        "heading": "Grievance Officer",
+        "html": "<p>If you are not happy with how we handled your complaint, please write to our Grievance Officer:</p><p><strong>[Grievance Officer full name]</strong>, [Designation]<br>[Legal entity name]<br>[Registered office address]<br>Email: <a href=\"mailto:[grievance@tworoutes.in]\">[grievance@tworoutes.in]</a> · Phone: [+91 XXXXX XXXXX]<br>Working hours: [Monday to Saturday, 10:00 to 18:00 IST]</p><p>We acknowledge every complaint within 48 hours and aim to resolve it within 15 days (and in any case within one month). See our <a href=\"/privacy\">Privacy Policy</a> and <a href=\"/terms\">Terms &amp; Conditions</a> for details.</p>"
+      },
+      {
+        "id": "faqs",
+        "type": "faqList",
+        "heading": "Quick answers",
+        "categories": [
+          "Account & support"
+        ],
+        "limit": 4,
+        "searchable": false,
+        "faqSchema": true
+      }
+    ]
+  },
+  {
+    "slug": "stores",
+    "kind": "system",
+    "title": "Indian stores you can shop",
+    "intro": "Use your TwoRoutes address on any Indian online store. Here are some favourites to get you started.",
+    "seo": {
+      "title": "Popular Indian Online Stores to Shop Abroad",
+      "description": "Shop fashion, beauty, books, electronics, Ayurveda and snacks from popular Indian stores and ship worldwide with your TwoRoutes address.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "stores",
+        "type": "storeGrid",
+        "heading": "Shop by category",
+        "limit": 200,
+        "showFilter": true
+      },
+      {
+        "id": "tips",
+        "type": "richText",
+        "heading": "Tips for shopping Indian stores from abroad",
+        "html": "<ul><li><strong>Use your full TwoRoutes address</strong> with your Suite ID at checkout.</li><li><strong>Payment:</strong> many Indian stores accept international cards; some only accept Indian cards or UPI. If one store refuses your card, try another store or payment option.</li><li><strong>Phone number:</strong> if a store needs an Indian mobile number for delivery, use the number shown with your TwoRoutes address.</li><li><strong>Check restricted items</strong> on our <a href=\"/prohibited-items\">prohibited items</a> page before you buy, especially food, liquids, medicines and batteries.</li><li><strong>Returns:</strong> if you need to return an item to an Indian seller, tell us before you ship it abroad. Returns are much easier inside India.</li></ul><p>We are not affiliated with the stores listed. Store names belong to their owners and are shown only to help you find where to shop.</p>"
+      },
+      {
+        "id": "cta",
+        "type": "cta",
+        "heading": "Get your Indian address and start shopping",
+        "primaryCta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        },
+        "tone": "orange"
+      }
+    ]
+  },
+  {
+    "slug": "faqs",
+    "kind": "system",
+    "title": "Help centre & FAQs",
+    "intro": "Answers about your Indian address, shipping, prices, customs and your account.",
+    "seo": {
+      "title": "FAQs: Shopping & Shipping from India",
+      "description": "Answers about your Indian address, Suite ID, delivery times, shipping prices, customs duty, prohibited items, storage, payments and refunds.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "faq-all",
+        "type": "faqList",
+        "heading": "Frequently asked questions",
+        "categories": [],
+        "limit": 50,
+        "searchable": true,
+        "faqSchema": true
+      },
+      {
+        "id": "cta",
+        "type": "cta",
+        "heading": "Still need help?",
+        "text": "Message us on WhatsApp or send us a note. Real people reply within one working day.",
+        "primaryCta": {
+          "label": "Contact us",
+          "href": "/contact"
+        },
+        "secondaryCta": {
+          "label": "Read our guides",
+          "href": "/blog"
+        },
+        "tone": "light"
+      }
+    ]
+  },
+  {
+    "slug": "blog",
+    "kind": "system",
+    "title": "Shipping guides & tips",
+    "intro": "Practical guides to shopping from India and shipping abroad: customs, prices, festivals and more.",
+    "seo": {
+      "title": "Guides to Shopping & Shipping from India",
+      "description": "Simple guides on shipping from India to the USA, UK, UAE and more: customs duty, volumetric weight, food and Ayurveda rules, Diwali gifts.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "cta",
+        "type": "cta",
+        "heading": "Ready to try it?",
+        "text": "Get a free Indian address and ship your first box.",
+        "primaryCta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        },
+        "tone": "dark"
+      }
+    ]
+  },
+  {
+    "slug": "prohibited-items",
+    "kind": "system",
+    "title": "Prohibited & restricted items",
+    "intro": "Please check this list before you buy. The same list is used when you fill in the customs form.",
+    "seo": {
+      "title": "Prohibited & Restricted Items from India",
+      "description": "What you cannot ship from India, and what needs extra checks by country: batteries, liquids, food, medicines, Ayurveda, seeds and more.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "intro",
+        "type": "richText",
+        "heading": "Why some items cannot be shipped",
+        "html": "<p>Airlines, courier companies, Indian export law and the customs rules of your country all limit what can travel by air. Items marked <strong>Not allowed</strong> will not be shipped. Items marked <strong>Allowed with checks</strong> may need an invoice, a prescription, special packing or may be accepted only in some countries.</p><ul><li><strong>Food:</strong> sealed, factory-packed and labelled food with an ingredient list and expiry date is usually fine. Homemade food, meat, dairy (including ghee and paneer), fresh fruit, vegetables and seeds are restricted in many countries such as Australia, New Zealand, the USA and Canada.</li><li><strong>Medicines and Ayurveda:</strong> personal quantities may be allowed with a prescription and a store invoice. Rules differ by country and customs may hold or destroy medicines. Read our <a href=\"/blog/ship-ayurveda-food-medicines-from-india\">guide to food, Ayurveda and medicines</a>.</li><li><strong>Batteries and electronics:</strong> devices with built-in batteries can usually be shipped by courier; loose lithium batteries and power banks cannot.</li><li><strong>Liquids and cosmetics:</strong> flammable liquids, aerosols and alcohol-based perfumes are restricted on aircraft.</li></ul><p>If we find a prohibited item in your parcel, we will contact you. It may be returned to the seller in India at your cost or disposed of as required by law. Full details are in our <a href=\"/terms\">Terms &amp; Conditions</a>.</p>"
+      },
+      {
+        "id": "cta",
+        "type": "cta",
+        "heading": "Not sure about an item?",
+        "text": "Ask us before you buy. We are happy to check.",
+        "primaryCta": {
+          "label": "Ask on WhatsApp or email",
+          "href": "/contact"
+        },
+        "tone": "light"
+      }
+    ]
+  },
+  {
+    "slug": "ship-to",
+    "kind": "system",
+    "title": "Countries we ship to",
+    "intro": "Shop from India and ship to your country with Express, Standard or Economy delivery.",
+    "heroImage": {
+      "url": "media:ship-to/ship-to-cover-world-desktop.webp",
+      "alt": "World map with delivery routes from India to other countries",
+      "width": 1920,
+      "height": 640
+    },
+    "seo": {
+      "title": "Ship from India to 190+ Countries",
+      "description": "See delivery times, customs tips and prices for shipping from India to your country. Free Indian address, 30 days storage, pay in ₹ or $.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "countries",
+        "type": "countryGrid",
+        "heading": "Choose your country",
+        "intro": "Pick your country to see delivery times, customs notes and an instant price.",
+        "countries": [],
+        "limit": 250
+      },
+      {
+        "id": "calculator",
+        "type": "calculator",
+        "anchor": "calculator",
+        "heading": "Get an instant price for your country",
+        "compact": true
+      },
+      {
+        "id": "why",
+        "type": "features",
+        "heading": "Why ship from India with TwoRoutes",
+        "tone": "surface",
+        "columns": 3,
+        "items": [
+          {
+            "icon": "storage",
+            "title": "30 days free storage",
+            "text": "Wait for all your orders, then ship together."
+          },
+          {
+            "icon": "package",
+            "title": "Combine and save",
+            "text": "One box instead of many saves up to 70%."
+          },
+          {
+            "icon": "tag",
+            "title": "Customs made simple",
+            "text": "We prepare the invoice and declaration with you. Duties are estimated before you pay."
+          }
+        ]
+      },
+      {
+        "id": "customs-note",
+        "type": "richText",
+        "heading": "Customs and duties",
+        "html": "<p>Import duty and taxes are set by the destination country and are usually paid by the receiver on delivery. Thresholds and rules change from time to time, so we show an estimate before you pay. Check the <a href=\"/prohibited-items\">prohibited items list</a> and read our <a href=\"/blog/customs-duty-guide-shipping-from-india\">customs duty guide</a> for more.</p>"
+      },
+      {
+        "id": "faqs",
+        "type": "faqList",
+        "heading": "Shipping questions",
+        "categories": [
+          "Shipping & delivery",
+          "Customs & duties"
+        ],
+        "limit": 6,
+        "searchable": false,
+        "faqSchema": true
+      },
+      {
+        "id": "cta",
+        "type": "cta",
+        "heading": "Start shopping from India",
+        "text": "Your free Indian address is ready in under a minute.",
+        "primaryCta": {
+          "label": "Get my free Indian address",
+          "href": "/signup"
+        },
+        "secondaryCta": {
+          "label": "Check shipping rates",
+          "href": "/rates"
+        },
+        "tone": "dark"
+      }
+    ]
+  },
+  {
+    "slug": "privacy",
+    "kind": "policy",
+    "title": "Privacy Policy",
+    "intro": "How we collect, use, share and protect your personal data, and how you can use your rights under Indian law.",
+    "version": "1.0",
+    "effectiveDate": "2026-12-07",
+    "published": true,
+    "inSitemap": true,
+    "seo": {
+      "title": "Privacy Policy",
+      "description": "How TwoRoutes collects, uses, shares and protects your personal data under the DPDP Act 2023, and how to exercise your rights or raise a grievance.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "body",
+        "type": "richText",
+        "html": "<p><strong>Version 1.0</strong> · Effective from 7 December 2026 · Last updated 7 December 2026</p><p>This Privacy Policy applies to the website tworoutes.in, its mobile pages and related services (together, the \"<strong>Platform</strong>\") operated by [Legal entity name, e.g. TwoRoutes Logistics Private Limited] (CIN [CIN], GSTIN [GSTIN]), registered office [Registered office address, City, State, PIN] (\"<strong>TwoRoutes</strong>\", \"<strong>we</strong>\", \"<strong>us</strong>\").</p>\n<p>This is our privacy notice under the Digital Personal Data Protection Act, 2023 (the \"<strong>DPDP Act</strong>\"), the Digital Personal Data Protection Rules, 2025, and the Information Technology Act, 2000 and rules made under it. It explains, in plain language, what personal data we process, why, and how you can control it. We are the \"Data Fiduciary\" for the personal data described here.</p>\n\n<h2>1. Personal data we collect</h2>\n<table>\n<thead><tr><th>Category</th><th>Examples</th><th>Source</th></tr></thead>\n<tbody>\n<tr><td>Identity and contact</td><td>Name, email address, mobile number, country, preferred currency</td><td>You, at sign-up and in your profile</td></tr>\n<tr><td>Delivery addresses</td><td>Names, addresses and phone numbers of you and the people you ship to</td><td>You</td></tr>\n<tr><td>Know-your-customer (KYC) data</td><td>Copy of passport or government ID and address proof, where courier or customs rules require it for export</td><td>You</td></tr>\n<tr><td>Parcel and shipment data</td><td>Store name, tracking numbers, contents, declared value, invoices, weight, size, photos of parcels, customs declarations</td><td>You, Indian sellers, couriers and our warehouse</td></tr>\n<tr><td>Payment data</td><td>Amount, currency, payment status, transaction and refund references, wallet balance. <em>We do not see or store your full card number, CVV or UPI PIN — these are handled by our payment gateway, Razorpay.</em></td><td>You and Razorpay</td></tr>\n<tr><td>Support and communications</td><td>Chat, email, WhatsApp and phone messages, call notes, feedback</td><td>You</td></tr>\n<tr><td>Consent records</td><td>What you agreed to, the policy version, date and time, IP address, browser/device and where you agreed</td><td>Our systems</td></tr>\n<tr><td>Technical and usage data</td><td>IP address, device and browser type, pages visited, log-in times, cookies (see our <a href=\"/cookie-policy\">Cookie Policy</a>)</td><td>Our systems</td></tr>\n</tbody>\n</table>\n<p>We do not ask for sensitive data such as health, religion, caste or biometric data. Please do not send it to us. If a parcel contains medicines, we only record what customs requires.</p>\n\n<h2>2. Why we use your data (purposes)</h2>\n<ul>\n<li><strong>To provide the service you sign up for</strong> — create your account and Suite ID, receive, photograph, store, consolidate and ship your parcels, prepare customs paperwork, and deliver to the address you choose.</li>\n<li><strong>Payments</strong> — calculate quotes, take payments, issue GST invoices, process refunds and wallet credits.</li>\n<li><strong>Notifications</strong> — tell you about parcel arrivals, storage reminders, shipment status and account security by email, SMS and WhatsApp. These service messages are part of the service.</li>\n<li><strong>Support</strong> — answer questions and resolve complaints.</li>\n<li><strong>Safety and legal compliance</strong> — prevent fraud and misuse, check for prohibited items, meet customs, tax, export and law-enforcement requirements, and protect our rights.</li>\n<li><strong>Improving the Platform</strong> — understand how the Platform is used, fix errors and improve features (using aggregated or de-identified data where possible).</li>\n<li><strong>Marketing (only with your separate consent)</strong> — offers, festival reminders and news by email or WhatsApp. This is optional and you can stop it at any time.</li>\n</ul>\n\n<h2>3. Legal basis</h2>\n<p>We process your personal data on the basis of your <strong>consent</strong>, which you give when you create an account and accept this Privacy Policy and our <a href=\"/terms\">Terms &amp; Conditions</a>, and separately for marketing. We may also process data for <strong>legitimate uses</strong> allowed by Section 7 of the DPDP Act, for example where you voluntarily give us data for a specific purpose, to comply with law or court orders, or in a medical emergency.</p>\n\n<h2>4. Who we share data with</h2>\n<p>We share only what is needed for each purpose, under contracts that require the recipient to protect it:</p>\n<ul>\n<li><strong>Courier and logistics partners</strong> in India and abroad (name, delivery address, phone, parcel contents and value) to transport and deliver your shipment.</li>\n<li><strong>Customs and government authorities</strong> in India and the destination country, as required for export and import clearance.</li>\n<li><strong>Payment gateway</strong> — Razorpay Software Private Limited — to process payments and refunds.</li>\n<li><strong>Service providers (Data Processors)</strong> that host or run parts of the Platform for us: [cloud hosting provider], [database provider], Google (Workspace/Drive for files), [email provider], [WhatsApp Business solution provider], [SMS provider], [analytics provider, if enabled].</li>\n<li><strong>Professional advisers</strong> (auditors, lawyers) and, if our business is reorganised or sold, the new owner, who must respect this policy.</li>\n<li><strong>Law enforcement</strong> when required by law.</li>\n</ul>\n<p>We do <strong>not</strong> sell your personal data.</p>\n\n<h2>5. Transfers outside India</h2>\n<p>Because we ship to other countries, your delivery data must be shared with couriers and customs authorities in the destination country. Some of our service providers may also store data outside India. We transfer data abroad only as permitted under Section 16 of the DPDP Act and never to a country restricted by the Government of India.</p>\n\n<h2>6. How long we keep data</h2>\n<ul>\n<li><strong>Account data</strong> — while your account is active, and for [3 years] after your last activity or account closure, unless you ask us to erase it earlier.</li>\n<li><strong>Orders, chats and records in your account</strong> — visible in your account for 60 days after they close; we then send reminders for 30 days, give a final 7-day download window and remove them from your account. A secure, compressed archive copy is kept for the periods below and restored only on request.</li>\n<li><strong>Invoices, payment and tax records</strong> — for at least 8 years, as required by GST and income-tax law.</li>\n<li><strong>Customs and shipping records</strong> — as required by customs and courier regulations (typically [5] years).</li>\n<li><strong>Logs and traffic data</strong> — at least one year, as required by the DPDP Rules and CERT-In directions.</li>\n<li><strong>Consent records</strong> — for as long as needed to prove consent, and at least [7] years.</li>\n</ul>\n<p>When the purpose is served and no law requires us to keep the data, we erase it or make it anonymous. If you have not used your account for a long time, we will give you at least 48 hours' notice before erasing your data, as the DPDP Rules require.</p>\n\n<h2>7. How we protect your data</h2>\n<p>We use reasonable security safeguards, including encryption in transit (HTTPS), encrypted passwords, role-based staff access with audit logs, restricted access to KYC documents, regular backups and monitoring for unauthorised access. Payment card data is handled only by our PCI-DSS compliant payment gateway. No system is completely secure; please keep your password private and tell us immediately if you suspect misuse.</p>\n\n<h2>8. If there is a data breach</h2>\n<p>If a personal data breach affects you, we will inform you without delay, in plain language, with what happened, the likely consequences, what we are doing about it, what you can do to protect yourself, and whom to contact. We will also report it to the Data Protection Board of India and, where required, to CERT-In within the time limits set by law.</p>\n\n<h2>9. Your rights</h2>\n<p>Under the DPDP Act you have the right to:</p>\n<ul>\n<li><strong>Access</strong> — get a summary of the personal data we process about you, the processing activities, and the identities of other Data Fiduciaries and Processors we have shared it with.</li>\n<li><strong>Correction, completion and updating</strong> — most details can be changed directly in your account.</li>\n<li><strong>Erasure</strong> — ask us to delete your data, unless we must keep it by law (for example, tax invoices).</li>\n<li><strong>Withdraw consent</strong> — at any time, as easily as you gave it. Marketing consent can be switched off in <em>Account → Profile → Communication preferences</em> or by replying STOP on WhatsApp or using the unsubscribe link in emails. Withdrawing consent for the core service means we can no longer provide it, and we may need to close your account after any shipments in progress are completed. Withdrawal does not affect processing already done.</li>\n<li><strong>Grievance redressal</strong> — complain to us (see section 11) and get a response.</li>\n<li><strong>Nominate</strong> a person to exercise your rights if you die or become incapable.</li>\n</ul>\n<p>To use any right, email <a href=\"mailto:[privacy@tworoutes.in]\">[privacy@tworoutes.in]</a> from your registered email address or use the in-account request option. We may need to verify your identity. We respond as soon as possible and within the time required by law (and in any case within 90 days).</p>\n<p>You may also manage your consent through a Consent Manager registered with the Data Protection Board of India, once such services are available.</p>\n<p>Your duties: under Section 15 of the DPDP Act you must give accurate information, not impersonate anyone and not file false or frivolous complaints.</p>\n\n<h2>10. Children</h2>\n<p>The Platform is meant for adults. You must be 18 or older to create an account. We do not knowingly process the personal data of children (under 18) or track or target advertising at them. If you believe a child has given us data, contact us and we will delete it.</p>\n\n<h2>11. Contact, grievances and complaints</h2>\n<p><strong>Questions about your data:</strong> [Name of contact person / Data Protection contact], email <a href=\"mailto:[privacy@tworoutes.in]\">[privacy@tworoutes.in]</a>.</p>\n<p><strong>Grievance Officer:</strong> [Full name], [Designation]<br>[Legal entity name, e.g. TwoRoutes Logistics Private Limited], [Registered office address, City, State, PIN]<br>Email: <a href=\"mailto:[grievance@tworoutes.in]\">[grievance@tworoutes.in]</a> · Phone: [+91 XXXXX XXXXX]<br>Working hours: [Monday to Saturday, 10:00 to 18:00 IST]</p>\n<p>We acknowledge complaints within 24 hours (48 hours at the latest) and resolve them within 15 days, and in any case within the time limits set by the DPDP Rules, the IT Rules 2021 and the Consumer Protection (E-Commerce) Rules 2020. If you are not satisfied with our response, you may complain to the <strong>Data Protection Board of India</strong> through its official website, after first using our grievance process.</p>\n\n<h2>12. Languages</h2>\n<p>You may ask us for this notice in any language listed in the Eighth Schedule to the Constitution of India by writing to [privacy@tworoutes.in].</p>\n\n<h2>13. Changes to this policy</h2>\n<p>We may update this policy. The version number and effective date at the top will change. If a change materially affects how we use your data, we will tell you by email or in your account and, where required, ask you to accept the new version before you continue.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "terms",
+    "kind": "policy",
+    "title": "Terms & Conditions",
+    "intro": "The agreement between you and TwoRoutes when you use our address, storage and shipping services.",
+    "version": "1.0",
+    "effectiveDate": "2026-12-07",
+    "published": true,
+    "inSitemap": true,
+    "seo": {
+      "title": "Terms & Conditions",
+      "description": "Terms for using TwoRoutes: your Indian address, storage, consolidation, customs declarations, prices, liability, prohibited items and grievances.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "body",
+        "type": "richText",
+        "html": "<p><strong>Version 1.0</strong> · Effective from 7 December 2026 · Last updated 7 December 2026</p><p>This Terms & Conditions applies to the website tworoutes.in, its mobile pages and related services (together, the \"<strong>Platform</strong>\") operated by [Legal entity name, e.g. TwoRoutes Logistics Private Limited] (CIN [CIN], GSTIN [GSTIN]), registered office [Registered office address, City, State, PIN] (\"<strong>TwoRoutes</strong>\", \"<strong>we</strong>\", \"<strong>us</strong>\").</p>\n<p>By creating an account or using the Platform you agree to these Terms, our <a href=\"/privacy\">Privacy Policy</a>, <a href=\"/shipping-policy\">Shipping Policy</a>, <a href=\"/refund-policy\">Refund Policy</a>, <a href=\"/cancellation-policy\">Cancellation Policy</a> and <a href=\"/cookie-policy\">Cookie Policy</a>. If you do not agree, please do not use the Platform.</p>\n\n<h2>1. Who can use TwoRoutes</h2>\n<ul><li>You must be at least 18 years old and able to enter a binding contract under Indian law.</li><li>You must give true, complete details and keep them up to date.</li><li>You are responsible for everything done through your account. Keep your password safe and tell us at once about any unauthorised use.</li><li>One account per person. Accounts cannot be transferred.</li></ul>\n\n<h2>2. Our service</h2>\n<p>TwoRoutes provides a parcel-forwarding service. We give you a personal delivery address at our warehouse in India with a unique Suite ID; receive parcels you buy from sellers in India; photograph, weigh, measure and store them; consolidate and repack them on request; prepare export documents with you; and arrange international delivery through our courier partners to the destinations shown on the Platform.</p>\n<p>We are <strong>not</strong> the seller of the goods you buy. Your purchase contract is with the store or seller. We are not responsible for the quality, authenticity, warranty, description or legality of goods supplied by sellers, or for sellers' delays, cancellations and refunds.</p>\n\n<h2>3. Your Indian address and Suite ID</h2>\n<ul><li>Always include your Suite ID on every order. Parcels that arrive without a Suite ID or with an incorrect one may be delayed. We will try to identify the owner; unidentified parcels are held for [30] days and may then be returned to the seller or disposed of.</li><li>The address may be used only for your own personal shopping and gifts, not for commercial resale, unless we agree otherwise in writing.</li><li>We may refuse delivery of parcels that are damaged, leaking, cash-on-delivery, or appear to contain prohibited items.</li></ul>\n\n<h2>4. Inspection, photos and storage</h2>\n<ul><li>We photograph and weigh parcels as they arrive. We may open parcels to verify contents, repack, comply with law or courier rules, or check for prohibited items. We do not test products or check whether they work.</li><li>Each parcel is stored <strong>free for 30 days</strong> from the day it is checked in. After that a storage fee of [₹X per parcel per day] applies, as shown in your account.</li><li>If parcels remain unpaid or unclaimed for [90] days after free storage ends and after at least [two] reminders, we may treat them as abandoned and dispose of, donate or sell them to recover charges, as permitted by law.</li></ul>\n\n<h2>5. Prohibited and restricted items</h2>\n<p>You must not send items that are illegal in India or the destination country, banned by our courier partners or airlines, or listed on our <a href=\"/prohibited-items\">Prohibited Items</a> page. This includes weapons, explosives, flammable items, narcotics, counterfeit goods, currency, and items that need export licences we do not hold. If we find such an item we may hold it, return it to the seller at your cost, hand it to the authorities or dispose of it. You are responsible for any fines, costs or losses caused by prohibited or wrongly declared items.</p>\n\n<h2>6. Customs declarations, duties and taxes</h2>\n<ul><li>You must describe contents and their value truthfully on the customs form. False or under-declared values are illegal and can lead to seizure, fines or prosecution.</li><li>Import duties, taxes and clearance charges in the destination country are the receiver's responsibility unless you choose a duties-paid option where available. Estimates we show are for guidance only; final amounts are set by customs.</li><li>We may need KYC documents (ID and address proof) to export your shipment. Shipments cannot leave India without them where they are required.</li></ul>\n\n<h2>7. Prices, payment and invoices</h2>\n<ul><li>Shipping is charged on chargeable weight (the higher of actual and volumetric weight, rounded up to the next 0.5 kg), plus any surcharges, optional services and GST, as shown before you pay. All charges are displayed before you confirm. Prices may change; the price you confirm at payment applies to that shipment.</li><li>Prices can be shown in Indian Rupees (₹) or US Dollars ($). Payments are processed in [INR] by Razorpay; any currency conversion by your bank or card issuer is outside our control.</li><li>If the final packed weight is lower than the weight you paid for, the difference is credited to your TwoRoutes wallet. If it is higher, we will ask you to pay the difference before dispatch.</li><li>We issue a GST tax invoice for every payment.</li><li>Wallet balance can be used for TwoRoutes services and can be withdrawn as described in our <a href=\"/refund-policy\">Refund Policy</a>. It does not earn interest.</li></ul>\n\n<h2>8. Delivery and liability</h2>\n<ul><li>Delivery times are estimates, not guarantees. Customs checks, weather, strikes, holidays and courier capacity can cause delays. See our <a href=\"/shipping-policy\">Shipping Policy</a>.</li><li>We take reasonable care of your parcels while they are in our warehouse. Our liability for loss of or damage to a parcel in our custody, or a shipment in transit, is limited to the lower of (a) the declared value of the affected goods and (b) [₹X / US$Y] per shipment, unless you bought shipment insurance, in which case the insurance terms apply.</li><li>We are not liable for indirect or consequential loss, loss of profit or loss of opportunity; for perishable goods; for damage caused by poor seller packaging that we could not reasonably detect; for items confiscated by customs; or for events beyond our reasonable control (force majeure).</li><li>Claims for loss or damage must be raised within [7] days of delivery (or of the expected delivery date for lost shipments) with photos and packaging retained.</li><li>Nothing in these Terms limits liability that cannot be limited under Indian law, including under the Consumer Protection Act, 2019.</li></ul>\n\n<h2>9. Acceptable use</h2>\n<p>You must not misuse the Platform: no fraud, money laundering, illegal goods, chargeback abuse, impersonation, hacking, scraping, uploading harmful code, or content that is unlawful, obscene, defamatory, infringes intellectual property or threatens the unity, integrity or security of India, as described in Rule 3(1)(b) of the IT Rules, 2021. We may suspend or close accounts that break these Terms, after notice where reasonable. You may stop using the Platform and close your account at any time.</p>\n\n<h2>10. Intellectual property</h2>\n<p>The TwoRoutes name, logo, website design and content belong to us or our licensors. Store names shown on the Platform belong to their owners and are used only to identify where you can shop; we are not affiliated with or endorsed by them.</p>\n\n<h2>11. Communication</h2>\n<p>By creating an account you agree to receive service messages about your account, parcels, payments and shipments by email, SMS and WhatsApp. Marketing messages are sent only if you opt in and can be stopped at any time.</p>\n\n<h2>12. Grievance redressal</h2>\n<p>For any complaint, first contact support at <a href=\"mailto:[support@tworoutes.in]\">[support@tworoutes.in]</a>. If unresolved, write to our Grievance Officer:</p>\n<p><strong>Grievance Officer:</strong> [Full name], [Designation]<br>[Legal entity name, e.g. TwoRoutes Logistics Private Limited], [Registered office address, City, State, PIN]<br>Email: <a href=\"mailto:[grievance@tworoutes.in]\">[grievance@tworoutes.in]</a> · Phone: [+91 XXXXX XXXXX]<br>Working hours: [Monday to Saturday, 10:00 to 18:00 IST]</p>\n<p>We acknowledge complaints within 48 hours and resolve them within one month of receipt (and within 15 days where the IT Rules, 2021 apply). You may also approach the National Consumer Helpline (1915 or consumerhelpline.gov.in) or the appropriate Consumer Commission.</p>\n\n<h2>13. Changes</h2>\n<p>We may change these Terms. We will show the new version number and date, and tell you about important changes in advance by email or in your account. If you keep using the Platform after the change takes effect, the new Terms apply. Where required, we will ask you to accept them again.</p>\n\n<h2>14. Governing law and disputes</h2>\n<p>These Terms are governed by the laws of India. Subject to your rights as a consumer to approach a Consumer Commission, the courts at [City], India have exclusive jurisdiction.</p>\n\n<h2>15. Company details</h2>\n<p>[Legal entity name, e.g. TwoRoutes Logistics Private Limited]<br>CIN: [CIN] · GSTIN: [GSTIN]<br>Registered office: [Registered office address, City, State, PIN]<br>Warehouse: [Warehouse address, City, State, PIN]<br>Customer support: <a href=\"mailto:[support@tworoutes.in]\">[support@tworoutes.in]</a> · [+91 XXXXX XXXXX] (calls and WhatsApp)</p>"
+      }
+    ]
+  },
+  {
+    "slug": "refund-policy",
+    "kind": "policy",
+    "title": "Refund Policy",
+    "intro": "When and how you get money back for TwoRoutes charges.",
+    "version": "1.0",
+    "effectiveDate": "2026-12-07",
+    "published": true,
+    "inSitemap": true,
+    "seo": {
+      "title": "Refund Policy",
+      "description": "When TwoRoutes refunds shipping, storage and service charges, how to request a refund, and how long refunds take to reach your account.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "body",
+        "type": "richText",
+        "html": "<p><strong>Version 1.0</strong> · Effective from 7 December 2026 · Last updated 7 December 2026</p><p>This Refund Policy applies to the website tworoutes.in, its mobile pages and related services (together, the \"<strong>Platform</strong>\") operated by [Legal entity name, e.g. TwoRoutes Logistics Private Limited] (CIN [CIN], GSTIN [GSTIN]), registered office [Registered office address, City, State, PIN] (\"<strong>TwoRoutes</strong>\", \"<strong>we</strong>\", \"<strong>us</strong>\").</p>\n<p>This policy covers charges you pay to TwoRoutes (shipping, storage, consolidation, insurance and other services). <strong>Refunds for goods you bought from Indian stores are handled by those stores</strong> under their own policies; we will help by returning items to sellers inside India where possible (see section 5).</p>\n\n<h2>1. When you are entitled to a refund</h2>\n<table>\n<thead><tr><th>Situation</th><th>Refund</th></tr></thead>\n<tbody>\n<tr><td>You cancel a paid shipment before it leaves our warehouse</td><td>Full shipping charge, less any service already performed (for example, packing or consolidation, as shown in your account)</td></tr>\n<tr><td>Final packed weight is lower than the weight you paid for</td><td>Difference credited to your wallet automatically</td></tr>\n<tr><td>We cannot ship your box (for example, a destination or service becomes unavailable, or an item is not allowed and you choose not to ship the rest)</td><td>Full shipping charge for the part not shipped</td></tr>\n<tr><td>Duplicate or failed payment where money was deducted</td><td>Full amount</td></tr>\n<tr><td>Shipment lost or damaged in transit</td><td>As per the claims process and liability limits in our <a href=\"/terms\">Terms</a> and any insurance you bought</td></tr>\n<tr><td>Service not delivered as described because of our error</td><td>Refund or credit of the affected charge</td></tr>\n</tbody>\n</table>\n\n<h2>2. When refunds are not available</h2>\n<ul><li>Once a shipment has been handed to the courier, shipping charges are not refundable because the service has started, except under section 1 (loss, damage or our error).</li><li>Delays caused by customs, weather, strikes or other events outside our control.</li><li>Shipments held, returned or destroyed by customs because of incorrect declarations, prohibited items or unpaid duties.</li><li>Import duties and taxes paid in the destination country (contact the courier or customs office about duty refunds).</li><li>Storage fees for days already used.</li></ul>\n\n<h2>3. How to request a refund</h2>\n<p>Use <em>Account → Payments → Request refund</em> or email <a href=\"mailto:[support@tworoutes.in]\">[support@tworoutes.in]</a> with your Suite ID, shipment number and reason. Claims for loss or damage must be made within [7] days with photos.</p>\n\n<h2>4. How and when you are paid</h2>\n<ul><li><strong>Wallet credit:</strong> instant once approved. You can use it for future shipments.</li><li><strong>Back to your original payment method:</strong> we start the refund within <strong>[7] working days</strong> of approval through Razorpay. Your bank or card issuer usually credits it within 5–10 working days after that. International cards may take longer and the amount you receive may differ slightly because of exchange rates and bank charges outside our control.</li><li><strong>Wallet withdrawal:</strong> you may ask to withdraw unused wallet balance to the original payment method at any time. [No fee applies.]</li><li>Failed or duplicate payments are reversed within the timelines set by the Reserve Bank of India.</li></ul>\n<p>Refunds are made in the currency of the original payment. We do not refund in cash.</p>\n\n<h2>5. Returning goods to Indian sellers</h2>\n<p>If an item that arrives at our warehouse is wrong, damaged or not what you ordered, tell us within your free storage period. We can hand it back to the seller's courier or send it to the seller's return address in India for a [domestic return fee] shown before you confirm. The seller decides on your product refund.</p>\n\n<h2>6. Contact and grievances</h2>\n<p>If you are not happy with a refund decision, contact our Grievance Officer:</p>\n<p><strong>Grievance Officer:</strong> [Full name], [Designation]<br>[Legal entity name, e.g. TwoRoutes Logistics Private Limited], [Registered office address, City, State, PIN]<br>Email: <a href=\"mailto:[grievance@tworoutes.in]\">[grievance@tworoutes.in]</a> · Phone: [+91 XXXXX XXXXX]<br>Working hours: [Monday to Saturday, 10:00 to 18:00 IST]</p>\n<p>See also our <a href=\"/cancellation-policy\">Cancellation Policy</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "shipping-policy",
+    "kind": "policy",
+    "title": "Shipping & Delivery Policy",
+    "intro": "How we receive, store, pack and ship your parcels from India, and what to expect on delivery.",
+    "version": "1.0",
+    "effectiveDate": "2026-12-07",
+    "published": true,
+    "inSitemap": true,
+    "seo": {
+      "title": "Shipping & Delivery Policy",
+      "description": "How TwoRoutes receives, stores, packs and ships parcels from India: delivery times, chargeable weight, customs duties, tracking and claims.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "body",
+        "type": "richText",
+        "html": "<p><strong>Version 1.0</strong> · Effective from 7 December 2026 · Last updated 7 December 2026</p><p>This Shipping & Delivery Policy applies to the website tworoutes.in, its mobile pages and related services (together, the \"<strong>Platform</strong>\") operated by [Legal entity name, e.g. TwoRoutes Logistics Private Limited] (CIN [CIN], GSTIN [GSTIN]), registered office [Registered office address, City, State, PIN] (\"<strong>TwoRoutes</strong>\", \"<strong>we</strong>\", \"<strong>us</strong>\").</p>\n\n<h2>1. Where we ship from and to</h2>\n<p>We currently ship <strong>from India</strong> to the destination countries shown in our calculator and on our <a href=\"/ship-to\">countries page</a>. Some destinations are available only on request; we will give you a quote before you pay. We do not deliver within India.</p>\n\n<h2>2. Receiving your parcels</h2>\n<ul><li>Our warehouse receives parcels on [Monday to Saturday], except public holidays.</li><li>Parcels are usually checked in, photographed and added to your locker within [1 working day] of arrival. You get an email and WhatsApp alert.</li><li>Each parcel is stored free for 30 days. See our <a href=\"/terms\">Terms</a> for storage fees after that.</li></ul>\n\n<h2>3. Shipping options and delivery times</h2>\n<table>\n<thead><tr><th>Option</th><th>Typical delivery time after dispatch</th><th>Tracking</th></tr></thead>\n<tbody>\n<tr><td>Express</td><td>4–6 working days</td><td>Full door-to-door tracking</td></tr>\n<tr><td>Standard</td><td>7–10 working days</td><td>Full tracking</td></tr>\n<tr><td>Economy</td><td>12–15 working days</td><td>Tracking may be limited in some countries</td></tr>\n</tbody>\n</table>\n<p>Times are estimates for most major destinations (for example the USA, UK, UAE, Canada and Australia). Remote areas, customs inspections, public holidays, peak festival seasons, weather and courier disruptions can add time. We dispatch paid shipments within <strong>[1–2 working days]</strong> after payment and receipt of any documents we need.</p>\n\n<h2>4. Packing</h2>\n<p>We pack each shipment in a sturdy box with protective material. When you choose consolidation, we combine your parcels and may remove bulky outer store packaging to reduce weight, unless you ask us to keep original boxes. Fragile items get extra protection on request.</p>\n\n<h2>5. Price and chargeable weight</h2>\n<p>Shipping is charged on chargeable weight: the higher of actual weight and volumetric weight (length × width × height in cm ÷ 5000), rounded up to the next 0.5 kg. The final price is confirmed after packing. See our <a href=\"/rates\">rates and calculator</a>.</p>\n\n<h2>6. Customs, duties and documents</h2>\n<ul><li>You complete a customs declaration (item description, quantity and value) for every shipment. We help you with this and prepare the commercial or gift invoice.</li><li>Import duties and taxes are set by the destination country and are normally paid by the receiver to the courier or customs. Our estimates are for guidance only.</li><li>Customs may ask the receiver for ID, a tax number, invoices or other documents. Please respond quickly to avoid delays or return charges.</li><li>Items refused by customs, or shipments refused by the receiver, may be returned to India or destroyed. Return shipping and any charges are payable by you.</li></ul>\n\n<h2>7. Tracking and delivery</h2>\n<p>You get a tracking number as soon as your shipment is handed to the courier. The courier will attempt delivery at the address you gave. If delivery fails, the courier may leave a note, try again or hold the parcel for collection. Please check your address and phone number carefully; changing an address after dispatch may not be possible and may cost extra.</p>\n\n<h2>8. Damage, loss and claims</h2>\n<p>If your box arrives damaged, please note it with the courier if possible, take photos before opening, keep all packaging and tell us within [7] days of delivery. If a shipment has not arrived [10 working days] after the latest expected delivery date, contact us and we will open an investigation with the courier. Compensation is as described in our <a href=\"/terms\">Terms</a> and <a href=\"/refund-policy\">Refund Policy</a>.</p>\n\n<h2>9. Contact</h2>\n<p>Questions about a shipment? Email <a href=\"mailto:[support@tworoutes.in]\">[support@tworoutes.in]</a> or message us on WhatsApp from the <a href=\"/contact\">contact page</a>.</p>"
+      }
+    ]
+  },
+  {
+    "slug": "cancellation-policy",
+    "kind": "policy",
+    "title": "Cancellation Policy",
+    "intro": "How to cancel a shipment request, an optional service or your TwoRoutes account.",
+    "version": "1.0",
+    "effectiveDate": "2026-12-07",
+    "published": true,
+    "inSitemap": true,
+    "seo": {
+      "title": "Cancellation Policy",
+      "description": "How to cancel a TwoRoutes shipment request, optional service or account, what it costs at each stage and how cancellation refunds are paid.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "body",
+        "type": "richText",
+        "html": "<p><strong>Version 1.0</strong> · Effective from 7 December 2026 · Last updated 7 December 2026</p><p>This Cancellation Policy applies to the website tworoutes.in, its mobile pages and related services (together, the \"<strong>Platform</strong>\") operated by [Legal entity name, e.g. TwoRoutes Logistics Private Limited] (CIN [CIN], GSTIN [GSTIN]), registered office [Registered office address, City, State, PIN] (\"<strong>TwoRoutes</strong>\", \"<strong>we</strong>\", \"<strong>us</strong>\").</p>\n\n<h2>1. Cancelling a shipment request</h2>\n<table>\n<thead><tr><th>When you cancel</th><th>What happens</th></tr></thead>\n<tbody>\n<tr><td>Before payment</td><td>Cancel any time in your account. No charge. Parcels go back to your locker.</td></tr>\n<tr><td>After payment, before packing starts</td><td>Cancel from your account or ask support. Full refund to your wallet or original payment method.</td></tr>\n<tr><td>After packing or consolidation, before handover to the courier</td><td>Ask support. We refund the shipping charge, less the packing or consolidation fee for work already done, as shown in your account.</td></tr>\n<tr><td>After handover to the courier</td><td>Cannot be cancelled. The courier may be able to return the shipment to India at your cost.</td></tr>\n</tbody>\n</table>\n<p>We do not charge any cancellation fee other than for work already done. If <strong>we</strong> cancel a paid shipment (for example, because a service is no longer available), you receive a full refund of the charges for that shipment.</p>\n\n<h2>2. Cancelling optional services</h2>\n<p>Requests for photos, repacking, consolidation or insurance can be cancelled free of charge until the work starts. Insurance cannot be cancelled after the shipment has been handed to the courier.</p>\n\n<h2>3. Orders placed with Indian stores</h2>\n<p>To cancel a purchase you made on a store's website, contact that store. If the item has already reached our warehouse, we can help return it to the seller within India (see our <a href=\"/refund-policy\">Refund Policy</a>).</p>\n\n<h2>4. Closing your account</h2>\n<p>You can ask us to close your account at any time from <em>Account → Profile</em> or by emailing <a href=\"mailto:[support@tworoutes.in]\">[support@tworoutes.in]</a>. Before we close it, you must ship, collect or ask us to dispose of any parcels in your locker and pay any outstanding charges. Unused wallet balance is refunded to your original payment method. We will keep records that the law requires us to keep, as explained in our <a href=\"/privacy\">Privacy Policy</a>.</p>\n\n<h2>5. How refunds are paid</h2>\n<p>Refunds for cancellations follow the timelines in our <a href=\"/refund-policy\">Refund Policy</a>: wallet credits are instant; refunds to your original payment method are started within [7] working days of approval.</p>\n\n<h2>6. Contact and grievances</h2>\n<p><strong>Grievance Officer:</strong> [Full name], [Designation]<br>[Legal entity name, e.g. TwoRoutes Logistics Private Limited], [Registered office address, City, State, PIN]<br>Email: <a href=\"mailto:[grievance@tworoutes.in]\">[grievance@tworoutes.in]</a> · Phone: [+91 XXXXX XXXXX]<br>Working hours: [Monday to Saturday, 10:00 to 18:00 IST]</p>"
+      }
+    ]
+  },
+  {
+    "slug": "cookie-policy",
+    "kind": "policy",
+    "title": "Cookie Policy",
+    "intro": "What cookies and similar technologies we use and how you can control them.",
+    "version": "1.0",
+    "effectiveDate": "2026-12-07",
+    "published": true,
+    "inSitemap": true,
+    "seo": {
+      "title": "Cookie Policy",
+      "description": "Which cookies TwoRoutes uses for sign-in, security, preferences, payments and optional analytics, and how you can accept, reject or delete them.",
+      "noIndex": false
+    },
+    "blocks": [
+      {
+        "id": "body",
+        "type": "richText",
+        "html": "<p><strong>Version 1.0</strong> · Effective from 7 December 2026 · Last updated 7 December 2026</p><p>This Cookie Policy applies to the website tworoutes.in, its mobile pages and related services (together, the \"<strong>Platform</strong>\") operated by [Legal entity name, e.g. TwoRoutes Logistics Private Limited] (CIN [CIN], GSTIN [GSTIN]), registered office [Registered office address, City, State, PIN] (\"<strong>TwoRoutes</strong>\", \"<strong>we</strong>\", \"<strong>us</strong>\").</p>\n\n<h2>1. What cookies are</h2>\n<p>Cookies are small text files stored on your device when you visit a website. We also use similar technologies such as local storage. They help the Platform work, keep you signed in and, if you allow it, help us understand how the Platform is used.</p>\n\n<h2>2. Cookies we use</h2>\n<table>\n<thead><tr><th>Type</th><th>Purpose</th><th>Examples</th><th>Can you turn it off?</th></tr></thead>\n<tbody>\n<tr><td>Strictly necessary</td><td>Sign-in sessions, security (fraud and bot protection, CSRF), load balancing, remembering your cookie choice</td><td>[session cookie name], [csrf cookie name]</td><td>No — the Platform cannot work without them</td></tr>\n<tr><td>Preferences</td><td>Remember your currency (₹ or $), last country chosen in the calculator and display settings</td><td>[currency preference key]</td><td>Yes, but you will need to choose again each visit</td></tr>\n<tr><td>Analytics (optional)</td><td>Count visits and see which pages are useful, so we can improve them. Data is aggregated.</td><td>[Google Analytics 4 (_ga, _ga_*) — only if enabled]</td><td>Yes — only set with your consent</td></tr>\n<tr><td>Payment</td><td>Set by Razorpay during checkout to process payments securely and prevent fraud</td><td>Razorpay checkout cookies</td><td>Needed only when you pay</td></tr>\n<tr><td>Support chat</td><td>Keep your chat conversation open while you browse</td><td>[chat widget cookie]</td><td>Needed only if you use chat</td></tr>\n</tbody>\n</table>\n<p>We do not use advertising or cross-site tracking cookies. [Update this section if marketing pixels are added in future.]</p>\n\n<h2>3. Your choices</h2>\n<ul><li>When you first visit, you can accept or reject optional cookies. You can change your choice at any time using the <em>Cookie settings</em> link in the footer.</li><li>You can also block or delete cookies in your browser settings. Blocking strictly necessary cookies will stop sign-in and checkout from working.</li></ul>\n\n<h2>4. How long cookies last</h2>\n<p>Session cookies are deleted when you close your browser. Other cookies last from a few hours up to [13 months], after which we ask for your consent again.</p>\n\n<h2>5. More information</h2>\n<p>Personal data collected through cookies is handled as described in our <a href=\"/privacy\">Privacy Policy</a>. Questions? Email <a href=\"mailto:[privacy@tworoutes.in]\">[privacy@tworoutes.in]</a>.</p>"
+      }
+    ]
+  }
+]
