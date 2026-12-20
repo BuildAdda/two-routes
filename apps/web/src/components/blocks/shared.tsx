@@ -36,7 +36,8 @@ export type Tone = 'light' | 'surface' | 'dark' | 'orange';
 const TONES: Record<Tone, string> = {
   light: 'bg-white text-ink',
   surface: 'bg-surface text-ink',
-  dark: 'bg-navy text-white',
+  // v2 white theme (client choice): a CMS 'dark' section renders as a soft, light feature band.
+  dark: 'bg-mesh-light text-ink relative overflow-hidden',
   orange: 'bg-orange-50 text-ink',
 };
 
@@ -71,7 +72,7 @@ export function Section({
       aria-label={labelledBy ? undefined : label}
       className={cn(TONES[tone], compact ? 'py-8 sm:py-10' : 'section', anchor && 'scroll-mt-24', className)}
     >
-      <div className="container">{children}</div>
+      <div className="container relative">{children}</div>
     </section>
   );
 }
@@ -98,11 +99,11 @@ export function SectionHeading({
   if (!heading && !eyebrow && !intro) return null;
   const H = as;
   return (
-    <div className={cn('flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between', center && 'items-center text-center sm:flex-col sm:items-center')}>
+    <div data-reveal className={cn('flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between', center && 'items-center text-center sm:flex-col sm:items-center')}>
       <div className={cn('max-w-2xl', center && 'mx-auto')}>
         {eyebrow && <p className={cn('eyebrow', dark && 'text-orange')}>{eyebrow}</p>}
         {heading && (
-          <H id={id} className={cn(as === 'h1' ? 'h1-fluid' : 'h2-fluid', eyebrow && 'mt-2', dark ? 'text-white' : 'text-navy')}>
+          <H id={id} className={cn(as === 'h1' ? 'h1-fluid' : 'h2-fluid', eyebrow && 'mt-3', dark ? 'text-white' : 'text-navy')}>
             {heading}
           </H>
         )}

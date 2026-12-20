@@ -83,10 +83,10 @@ export function CookieConsent({ gaMeasurementId }: { gaMeasurementId?: string })
           ref={barRef}
           role="region"
           aria-label="Cookie notice"
-          className="fixed inset-x-0 bottom-0 z-cookie border-t border-line bg-white px-4 pb-[calc(0.75rem+env(safe-area-inset-bottom))] pt-3 shadow-pop"
+          className="fixed inset-x-3 bottom-[calc(0.75rem+env(safe-area-inset-bottom))] z-cookie animate-fade-in rounded-2xl border border-line bg-white/95 py-2 pl-4 pr-2 shadow-float backdrop-blur-xl sm:inset-x-auto sm:left-5 sm:max-w-md"
         >
-          <div className="mx-auto flex max-w-5xl flex-col gap-3 md:flex-row md:items-center md:justify-between">
-            <p className="text-sm text-ink-soft">
+          <div className={gaId ? 'flex flex-col gap-3 py-2' : 'flex items-center gap-3'}>
+            <p className="text-[13px] leading-5 text-ink-soft">
               {gaId
                 ? 'We use essential cookies to run this site and, with your permission, analytics cookies to improve it.'
                 : 'We only use essential cookies needed to run this site (login, currency choice).'}{' '}
@@ -94,7 +94,7 @@ export function CookieConsent({ gaMeasurementId }: { gaMeasurementId?: string })
                 Cookie policy
               </Link>
             </p>
-            <div className="flex shrink-0 gap-2">
+            <div className="flex shrink-0 justify-end gap-2">
               {gaId ? (
                 <>
                   <button type="button" onClick={() => save('essential')} className="btn btn-outline flex-1 px-4 text-sm md:flex-none">
@@ -105,7 +105,7 @@ export function CookieConsent({ gaMeasurementId }: { gaMeasurementId?: string })
                   </button>
                 </>
               ) : (
-                <button type="button" onClick={() => save('essential')} className="btn btn-primary w-full px-6 text-sm md:w-auto">
+                <button type="button" onClick={() => save('essential')} className="btn btn-primary px-5 text-sm">
                   OK
                 </button>
               )}

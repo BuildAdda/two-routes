@@ -80,6 +80,7 @@ export function ChatWidget({ raised = false }: { raised?: boolean }) {
   const [status, setStatus] = useState<'idle' | 'connecting' | 'ready' | 'error'>('idle');
   const [text, setText] = useState('');
   const [sending, setSending] = useState(false);
+  const [behindHero, setBehindHero] = useState(false);
   const socketRef = useRef<Socket | null>(null);
   const listRef = useRef<HTMLDivElement>(null);
 
@@ -136,6 +137,15 @@ export function ChatWidget({ raised = false }: { raised?: boolean }) {
     },
     [],
   );
+
+  // The hero's own buttons sit where the floating button is on small screens; step aside until it scrolls away.
+  useEffect(() => {
+    const hero = document.querySelector('[data-hero]');
+    if (!hero || typeof IntersectionObserver !== 'function') return;
+    const obs = new IntersectionObserver(([e]) => setBehindHero(Boolean(e?.isIntersecting)), { rootMargin: '0px 0px -45% 0px' });
+    obs.observe(hero);
+    return () => obs.disconnect();
+  }, []);
 
   useEffect(() => {
     listRef.current?.scrollTo({ top: listRef.current.scrollHeight, behavior: 'smooth' });
@@ -211,6 +221,7 @@ export function ChatWidget({ raised = false }: { raised?: boolean }) {
         aria-expanded={open}
         // Position (incl. cookie bar height, account bottom bar, page action bars) lives in globals.css (.chat-fab).
         data-raised={raised ? '' : undefined}
+        data-behind-hero={behindHero && !open ? '' : undefined}
         className={cn(
           'chat-fab fixed right-4 z-chat inline-flex h-14 w-14 items-center justify-center rounded-full bg-teal text-white shadow-pop transition hover:bg-teal-700 sm:right-6',
         )}

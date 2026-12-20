@@ -107,7 +107,7 @@ function StepsFields({ b, set }: P<'steps'>) {
       <Eyebrow value={b.eyebrow} onChange={(eyebrow) => set({ eyebrow })} />
       <Heading value={b.heading} onChange={(heading) => set({ heading })} />
       <Intro value={b.intro} onChange={(intro) => set({ intro })} />
-      <SelectField label="Layout" help="Boxes side by side, or a vertical timeline." value={b.layout} onChange={(v) => set({ layout: v as 'grid' | 'timeline' })} options={[{ value: 'grid', label: 'Boxes side by side' }, { value: 'timeline', label: 'Timeline (top to bottom)' }]} />
+      <SelectField label="Layout" help="Boxes side by side, a vertical timeline, or the animated scroll journey (best on the home page, 4 steps)." value={b.layout} onChange={(v) => set({ layout: v as 'grid' | 'timeline' | 'journey' })} options={[{ value: 'grid', label: 'Boxes side by side' }, { value: 'timeline', label: 'Timeline (top to bottom)' }, { value: 'journey', label: 'Scroll journey (animated)' }]} />
       <RepeatableList
         label="Steps"
         help="Between 1 and 10 steps. They are numbered automatically."

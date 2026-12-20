@@ -45,7 +45,7 @@ export function Footer({ settings }: { settings: SiteSettings }) {
       className="relative border-t border-line bg-surface pb-[calc(1rem+env(safe-area-inset-bottom))] text-ink-soft"
     >
       <div
-        className="container grid grid-cols-2 gap-x-6 gap-y-8 py-10 sm:grid-cols-3 lg:grid-cols-[minmax(0,1.5fr)_repeat(var(--footer-cols),minmax(0,1fr))] lg:gap-x-8"
+        className="container grid grid-cols-2 gap-x-6 gap-y-8 py-12 sm:grid-cols-3 sm:py-16 lg:grid-cols-[minmax(0,1.5fr)_repeat(var(--footer-cols),minmax(0,1fr))] lg:gap-x-8"
         style={{ ['--footer-cols' as string]: colCount }}
       >
         <div className="col-span-2 sm:col-span-3 lg:col-span-1">

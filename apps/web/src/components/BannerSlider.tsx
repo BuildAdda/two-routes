@@ -35,16 +35,34 @@ function BannerPicture({ banner, eager }: { banner: BannerItem; eager: boolean }
       <img
         {...mobileProps}
         fetchPriority={eager ? 'high' : undefined}
-        className={cn('object-cover md:object-center', banner.imageMobile ? 'object-top' : 'object-center')}
+        className={cn('object-cover md:object-center lg:object-right', banner.imageMobile ? 'object-top' : 'object-center')}
       />
     </picture>
   );
 }
 
+const Arrow = () => (
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <path d="M5 12h14M13 6l6 6-6 6" />
+  </svg>
+);
+
 /** Banners from Admin → Banner Manager. Auto-scroll keeps running under the mouse (the hero is most of the
  *  first screen, so hover-pause made it look broken); it pauses while a keyboard user is inside it, when the
  *  user presses pause, and under reduced motion. */
-export function BannerSlider({ banners: input, firstIsH1 = true }: { banners: BannerItem[]; firstIsH1?: boolean }) {
+export function BannerSlider({
+  banners: input,
+  firstIsH1 = true,
+  secondary,
+  trust = [],
+}: {
+  banners: BannerItem[];
+  firstIsH1?: boolean;
+  /** Second button on every slide (e.g. "Check rates"); hidden when it repeats the slide's own CTA. */
+  secondary?: { label: string; href: string };
+  /** Short highlight chips along the bottom of the hero (desktop). */
+  trust?: string[];
+}) {
   // CMS data: drop anything that cannot be shown instead of crashing the hero.
   const banners = useMemo(() => (Array.isArray(input) ? input : []).filter((b) => b?.id && b.title && b.imageDesktop), [input]);
   const [rawIndex, setIndex] = useState(0);
@@ -59,14 +77,15 @@ export function BannerSlider({ banners: input, firstIsH1 = true }: { banners: Ba
     if (count > 0) setIndex(((i % count) + count) % count);
   }, [count]);
   const paused = keyboardPause || userPaused || reducedMotion;
+  const rawSec = banners[index]?.autoScrollSec;
+  const seconds = typeof rawSec === 'number' && Number.isFinite(rawSec) ? rawSec : 5;
+  const slideMs = Math.max(seconds, 3) * 1000;
 
   useEffect(() => {
-    const raw = banners[index]?.autoScrollSec;
-    const seconds = typeof raw === 'number' && Number.isFinite(raw) ? raw : 5;
     if (count <= 1 || paused || seconds <= 0) return;
-    const timer = window.setTimeout(() => go(index + 1), Math.max(seconds, 3) * 1000);
+    const timer = window.setTimeout(() => go(index + 1), slideMs);
     return () => window.clearTimeout(timer);
-  }, [index, paused, count, banners, go]);
+  }, [index, paused, count, seconds, slideMs, go]);
 
   if (count === 0) return null;
 
@@ -77,14 +96,16 @@ export function BannerSlider({ banners: input, firstIsH1 = true }: { banners: Ba
     );
   };
 
-  // Minimalism (UI Style Guide v2.2, page 7): a light rounded card inside the page width, dark light-weight text
-  // over a white fade on the left (desktop), art on top + text below (phone), arrows + dots.
+  // v2 white hero. The banner art is made for this: desktop files are 3:1 with an empty white left third for
+  // the text, phone files are 4:5 fading to white at the bottom. So the art is shown at its own ratio (never
+  // cropped into the photo): phone 4:5 with the text below, tablet 3:1 with the text below, desktop full-bleed
+  // at 3:1 (at least 30rem tall; any extra crop comes off the empty white left side) with the text on the left.
   return (
     <section
       data-hero={firstIsH1 ? '' : undefined}
       aria-roledescription="carousel"
       aria-label="Offers"
-      className="container relative pt-4 sm:pt-6"
+      className="relative"
       // Only keyboard focus pauses; a mouse click on a dot leaves focus on it and must not stop the slideshow.
       onFocus={(e) => {
         try {
@@ -110,85 +131,83 @@ export function BannerSlider({ banners: input, firstIsH1 = true }: { banners: Ba
         touchX.current = null;
       }}
     >
-      <div className="relative overflow-hidden rounded-2xl border border-line bg-surface">
+      <div className="relative overflow-hidden bg-white">
         <div
-          className={cn('flex', !reducedMotion && 'transition-transform duration-[400ms] ease-out')}
+          className={cn('relative flex', !reducedMotion && 'transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)]')}
           style={{ transform: `translateX(-${index * 100}%)` }}
           aria-live={paused ? 'polite' : 'off'}
         >
           {banners.map((b, i) => (
             <div
               key={b.id}
-              className="relative flex w-full shrink-0 flex-col bg-white lg:block lg:h-[26rem]"
+              className="relative flex w-full shrink-0 flex-col lg:block lg:h-[clamp(30rem,33.34vw,42rem)]"
               role="group"
               aria-roledescription="slide"
               aria-label={`${i + 1} of ${count}`}
               aria-hidden={i !== index}
               inert={i !== index}
             >
-              {/* Phone (mobile art 4:5) and tablet (wide art 3:1): art on top, text below it — never text over the art.
-                Desktop (lg+): text over the left side of the wide art, which is designed with room for it. */}
-              <div className="relative aspect-[5/4] max-h-[60svh] w-full md:aspect-[3/1] md:max-h-none lg:absolute lg:inset-0 lg:aspect-auto">
+              <div className="relative aspect-[4/5] w-full md:aspect-[3/1] lg:absolute lg:inset-0 lg:aspect-auto">
                 <BannerPicture banner={b} eager={i === 0} />
-                <div className="absolute inset-x-0 bottom-0 h-1/5 bg-gradient-to-t from-white to-transparent lg:inset-0 lg:h-auto lg:bg-gradient-to-r lg:from-white lg:via-white/80 lg:to-transparent" />
+                <div className="absolute inset-x-0 bottom-0 h-1/4 bg-gradient-to-t from-white to-transparent md:h-1/6 lg:inset-y-0 lg:left-0 lg:right-auto lg:h-auto lg:w-[60%] lg:bg-gradient-to-r lg:from-white lg:from-40% lg:via-white/80 lg:to-transparent" />
               </div>
-              <div className="relative flex flex-1 flex-col px-5 pb-16 pt-2 sm:px-8 lg:absolute lg:inset-y-0 lg:left-0 lg:justify-center lg:px-14 lg:pb-0 lg:pt-0">
-                <div className="max-w-md text-navy">
-                  {i === 0 && firstIsH1 ? (
-                    <h1 className="h1-fluid">{b.title}</h1>
-                  ) : (
-                    <p className="h1-fluid">{b.title}</p>
-                  )}
-                  {b.subtitle && <p className="lead-fluid mt-3 text-ink-soft">{b.subtitle}</p>}
-                  {b.ctaText && b.ctaUrl && (
-                    <Link href={b.ctaUrl} onClick={() => track(b.id)} className="btn btn-accent mt-6">
-                      {b.ctaText}
-                    </Link>
-                  )}
+              <div className="relative -mt-10 flex flex-1 flex-col pb-20 md:mt-0 md:pt-6 lg:absolute lg:inset-0 lg:mt-0 lg:justify-center lg:pb-16 lg:pt-0">
+                <div className="container">
+                  <div
+                    className={cn(
+                      'max-w-xl text-navy lg:max-w-[34rem]',
+                      !reducedMotion && 'transition duration-700 ease-out',
+                      i === index ? 'translate-y-0 opacity-100' : 'translate-y-4 opacity-0',
+                    )}
+                  >
+                    {i === 0 && firstIsH1 ? (
+                      <h1 className="h1-fluid text-navy">{b.title}</h1>
+                    ) : (
+                      <p className="h1-fluid text-navy">{b.title}</p>
+                    )}
+                    {b.subtitle && <p className="lead-fluid mt-4 max-w-lg text-ink-soft">{b.subtitle}</p>}
+                    <div className="mt-8 flex flex-col gap-3 xs:flex-row xs:flex-wrap">
+                      {b.ctaText && b.ctaUrl && (
+                        <Link href={b.ctaUrl} onClick={() => track(b.id)} className="btn btn-accent">
+                          {b.ctaText} <Arrow />
+                        </Link>
+                      )}
+                      {secondary && secondary.href !== b.ctaUrl && (
+                        <Link href={secondary.href} className="btn btn-outline">
+                          {secondary.label}
+                        </Link>
+                      )}
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>
           ))}
         </div>
+
+        {trust.length > 0 && (
+          <div className="pointer-events-none absolute inset-x-0 bottom-6 hidden lg:block">
+            <ul className="container flex flex-wrap gap-2" aria-label="Highlights">
+              {trust.map((t) => (
+                <li key={t} className="inline-flex items-center gap-2 rounded-full border border-line bg-white/90 px-3.5 py-1.5 text-sm text-ink-soft shadow-sm">
+                  <span className="h-1.5 w-1.5 rounded-full bg-teal" aria-hidden="true" />
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
+
         {count > 1 && (
-          <>
-            {[
-              { label: 'Previous slide', step: -1, side: 'left-3', d: 'M15 18l-6-6 6-6' },
-              { label: 'Next slide', step: 1, side: 'right-3', d: 'M9 6l6 6-6 6' },
-            ].map((a) => (
-              <button
-                key={a.label}
-                type="button"
-                aria-label={a.label}
-                onClick={() => go(index + a.step)}
-                className={cn(
-                  'absolute top-1/2 hidden h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full border border-line bg-white/90 text-navy shadow-card transition hover:bg-white lg:inline-flex',
-                  a.side,
-                )}
-              >
-                <svg
-                  width="18"
-                  height="18"
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  aria-hidden="true"
-                >
-                  <path d={a.d} />
-                </svg>
-              </button>
-            ))}
-            <div className="absolute bottom-3 left-0 right-0 flex items-center justify-center gap-1 lg:bottom-4">
+          <div className="absolute inset-x-0 bottom-3 lg:bottom-5">
+            <div className="container flex items-center justify-center gap-1 lg:justify-end">
               <button
                 type="button"
                 onClick={() => setUserPaused((p) => !p)}
                 aria-label={userPaused ? 'Play slideshow' : 'Pause slideshow'}
-                className="inline-flex h-11 w-11 items-center justify-center rounded-full text-navy hover:bg-navy-50"
+                className="inline-flex h-11 w-11 items-center justify-center rounded-full text-navy hover:bg-navy-50 lg:bg-white/90 lg:shadow-sm"
               >
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   {userPaused ? <path d="M7 4l13 8-13 8z" /> : <path d="M6 4h4v16H6zM14 4h4v16h-4z" />}
                 </svg>
               </button>
@@ -199,18 +218,41 @@ export function BannerSlider({ banners: input, firstIsH1 = true }: { banners: Ba
                   aria-label={`Show slide ${i + 1}`}
                   aria-current={i === index}
                   onClick={() => go(i)}
-                  className="inline-flex h-11 min-w-[28px] items-center justify-center"
+                  className="inline-flex h-11 min-w-[24px] items-center justify-center"
                 >
-                  <span
-                    className={cn(
-                      'block h-2 rounded-full transition-all',
-                      i === index ? 'w-6 bg-navy' : 'w-2 bg-navy/25',
+                  <span className={cn('relative block h-1.5 overflow-hidden rounded-full bg-navy/15 transition-all duration-300', i === index ? 'w-10' : 'w-4')}>
+                    {i === index && (
+                      <span
+                        key={`${index}-${paused ? 'p' : 'r'}`}
+                        className="absolute inset-y-0 left-0 rounded-full bg-teal"
+                        style={
+                          paused
+                            ? { width: '100%' }
+                            : { width: '0%', animation: `hero-progress ${slideMs}ms linear forwards` }
+                        }
+                      />
                     )}
-                  />
+                  </span>
+                </button>
+              ))}
+              {[
+                { label: 'Previous slide', step: -1, d: 'M15 18l-6-6 6-6' },
+                { label: 'Next slide', step: 1, d: 'M9 6l6 6-6 6' },
+              ].map((a) => (
+                <button
+                  key={a.label}
+                  type="button"
+                  aria-label={a.label}
+                  onClick={() => go(index + a.step)}
+                  className="ml-1 hidden h-11 w-11 items-center justify-center rounded-full border border-line bg-white text-navy shadow-sm transition hover:border-navy lg:inline-flex"
+                >
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d={a.d} />
+                  </svg>
                 </button>
               ))}
             </div>
-          </>
+          </div>
         )}
       </div>
     </section>

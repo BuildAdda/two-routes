@@ -4,6 +4,7 @@ import { ChatWidget } from '@/components/ChatWidget';
 import { Footer } from '@/components/Footer';
 import { Header } from '@/components/Header';
 import { Logo } from '@/components/Logo';
+import { ScrollReveal } from '@/components/ScrollReveal';
 import { getSiteSettings } from '@/lib/site';
 
 export default async function SiteLayout({ children }: { children: ReactNode }) {
@@ -17,6 +18,7 @@ export default async function SiteLayout({ children }: { children: ReactNode }) 
       </main>
       <Footer settings={settings} />
       <ChatWidget />
+      <ScrollReveal />
     </>
   );
 }
