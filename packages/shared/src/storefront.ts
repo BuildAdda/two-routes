@@ -185,7 +185,8 @@ export const stepsBlock = z.object({
   eyebrow: optionalText(60),
   heading: trimmed(2, 120),
   intro: optionalText(400),
-  layout: z.enum(['grid', 'timeline']).default('grid'),
+  /** journey = sticky scroll story: the shop-and-ship animation builds up as each step scrolls past (web v2). */
+  layout: z.enum(['grid', 'timeline', 'journey']).default('grid'),
   items: z.array(z.object({ title: trimmed(2, 80), text: trimmed(2, 400), image: optionalImage })).min(1).max(10),
   cta: optionalCta,
   /** Emit HowTo structured data for this block. */

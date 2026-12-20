@@ -52,12 +52,19 @@ export function Header({ navigation, logo }: { navigation: Navigation; logo: Rea
   const pathname = usePathname() ?? '/';
   const [open, setOpen] = useState(false);
   const [loggedIn, setLoggedIn] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
 
   // Hint cookie set by the API at login (the real session cookie is httpOnly).
   useEffect(() => setLoggedIn(document.cookie.split('; ').some((c) => c === 'tr_li=1')), [pathname]);
   useEffect(() => setOpen(false), [pathname]);
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   const close = useCallback(() => {
     setOpen(false);
@@ -116,7 +123,10 @@ export function Header({ navigation, logo }: { navigation: Navigation; logo: Rea
     <>
       <header
         data-site-header
-        className="sticky top-0 z-header border-b border-line bg-white/95 supports-[backdrop-filter]:bg-white/85 supports-[backdrop-filter]:backdrop-blur"
+        className={cn(
+          'sticky top-0 z-header border-b bg-white/95 transition-shadow duration-300 supports-[backdrop-filter]:bg-white/75 supports-[backdrop-filter]:backdrop-blur-xl supports-[backdrop-filter]:backdrop-saturate-150',
+          scrolled ? 'border-line/70 shadow-soft' : 'border-transparent',
+        )}
       >
         <div className="container flex h-16 items-center justify-between gap-3">
           {logo}
@@ -127,8 +137,8 @@ export function Header({ navigation, logo }: { navigation: Navigation; logo: Rea
                 link={item}
                 current={isCurrent(item.href)}
                 className={cn(
-                  'inline-flex min-h-[44px] items-center rounded-lg px-3 text-sm font-medium transition hover:bg-navy-50',
-                  isCurrent(item.href) ? 'text-teal' : 'text-ink-soft',
+                  'inline-flex min-h-[40px] items-center rounded-full px-3.5 text-sm font-medium transition',
+                  isCurrent(item.href) ? 'bg-teal-50 text-teal' : 'text-ink-soft hover:bg-navy-50 hover:text-navy',
                 )}
               />
             ))}
@@ -152,7 +162,7 @@ export function Header({ navigation, logo }: { navigation: Navigation; logo: Rea
                 </Link>
                 <Link
                   href="/signup"
-                  className="hidden min-h-[44px] items-center rounded-full bg-navy px-5 text-sm font-semibold text-white hover:bg-navy-600 sm:inline-flex"
+                  className="hidden min-h-[44px] items-center rounded-full bg-gradient-to-r from-teal to-teal-500 px-5 text-sm font-semibold text-white shadow-glow transition hover:-translate-y-0.5 sm:inline-flex"
                 >
                   {cta.loggedOutLabel}
                 </Link>

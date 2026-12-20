@@ -128,7 +128,7 @@ export function QuoteCalculator({ lanes, initialCountry, compact = false, headin
   }
 
   return (
-    <div className={cn('rounded-2xl border border-line bg-white shadow-card', compact ? 'p-4 sm:p-5' : 'p-4 sm:p-6')} aria-labelledby={headingId}>
+    <div className={cn('rounded-3xl border border-line bg-white shadow-float', compact ? 'p-5 sm:p-7' : 'p-5 sm:p-8')} aria-labelledby={headingId}>
       {title && (
         <h2 id={headingId} className="mb-3 text-xl font-bold text-navy sm:text-2xl">
           {title}
@@ -226,7 +226,7 @@ export function QuoteCalculator({ lanes, initialCountry, compact = false, headin
           ))}
           <ul className="grid gap-3 md:grid-cols-3">
             {(result.quote.services ?? []).map((s) => (
-              <li key={s.service} className={cn('rounded-xl border p-4', s.available ? 'border-line' : 'border-dashed border-line opacity-70')}>
+              <li key={s.service} className={cn('rounded-2xl border p-4 transition', s.available ? 'border-line hover:border-teal hover:shadow-soft' : 'border-dashed border-line opacity-70')}>
                 <div className="flex items-baseline justify-between gap-2">
                   <p className="font-semibold text-navy">{s.name}</p>
                   <p className="text-sm text-ink-mute">{s.etaDays}</p>

@@ -5,6 +5,7 @@ import { SITE_URL } from '@/lib/site';
 import { JsonLd } from '../JsonLd';
 import { StoreCard } from '../StoreCard';
 import { StoreList } from '../StoreList';
+import { StoreMarquee } from './StoreMarquee';
 import { CtaLink, Section, SectionHeading, headingId, type BlockProps } from './shared';
 
 export async function StoreGridBlock({ block, ctx, meta }: BlockProps<BlockOf<'storeGrid'>>) {
@@ -21,6 +22,7 @@ export async function StoreGridBlock({ block, ctx, meta }: BlockProps<BlockOf<'s
         as={meta.isH1 ? 'h1' : 'h2'}
         action={!block.showFilter && block.cta ? <CtaLink cta={block.cta} variant="text" className="hidden sm:inline-flex" /> : undefined}
       />
+      {!block.showFilter && <StoreMarquee stores={all} />}
       <div className="mt-8">
         {block.showFilter ? (
           <StoreList stores={stores} />

@@ -83,7 +83,7 @@ export function FaqAccordion({ items, openId, onOpenChange }: FaqAccordionProps)
   if (!items?.length) return null;
 
   return (
-    <div className="mt-3 divide-y divide-line rounded-2xl border border-line bg-white">
+    <div className="mt-3 divide-y divide-line overflow-hidden rounded-3xl border border-line bg-white shadow-soft">
       {items.map((f) => {
         const isOpen = current === f._id;
         const panelId = `${baseId}-${f._id}`;
@@ -95,16 +95,16 @@ export function FaqAccordion({ items, openId, onOpenChange }: FaqAccordionProps)
                 aria-expanded={isOpen}
                 aria-controls={panelId}
                 onClick={() => setOpen(isOpen ? null : f._id)}
-                className="flex min-h-[44px] w-full cursor-pointer items-center justify-between gap-3 p-4 text-left font-medium text-navy"
+                className="flex min-h-[56px] w-full cursor-pointer items-center justify-between gap-3 px-5 py-4 text-left font-semibold text-navy transition hover:bg-surface"
               >
                 {f.question}
-                <span className={`shrink-0 text-xl text-teal transition ${isOpen ? 'rotate-45' : ''}`} aria-hidden="true">
+                <span className={`grid h-8 w-8 shrink-0 place-items-center rounded-full text-lg transition duration-300 ${isOpen ? 'rotate-45 bg-teal text-white' : 'bg-teal-50 text-teal'}`} aria-hidden="true">
                   +
                 </span>
               </button>
             </div>
             <div id={panelId} hidden={!isOpen}>
-              <p className="whitespace-pre-line px-4 pb-4 leading-7 text-ink-soft">{f.answer}</p>
+              <p className="whitespace-pre-line px-5 pb-5 leading-7 text-ink-soft">{f.answer}</p>
             </div>
           </div>
         );

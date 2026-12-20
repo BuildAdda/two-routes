@@ -21,6 +21,31 @@ module.exports = {
         skip: '80',
       },
       screens: { xs: '400px' },
+      // v2 redesign (web only, admin keeps the preset): stronger headings, softer radii, brand glow.
+      fontWeight: { bold: '700', extrabold: '800', black: '800' },
+      borderRadius: { '2xl': '1.25rem', '3xl': '1.75rem' },
+      colors: {
+        teal: { 300: '#5eead4', 400: '#2dd4bf', 500: '#14b8a6', 800: '#134e4a', 900: '#042f2e' },
+        midnight: { DEFAULT: '#06141b', 2: '#0a1f27', 3: '#0f2a33' },
+      },
+      boxShadow: {
+        glow: '0 10px 40px -10px rgba(20,184,166,.55)',
+        float: '0 24px 60px -20px rgba(6,20,27,.35)',
+        soft: '0 2px 4px rgba(16,24,40,.04), 0 12px 32px -12px rgba(16,24,40,.12)',
+      },
+      keyframes: {
+        'fade-in': { from: { opacity: '0', transform: 'translateY(4px)' }, to: { opacity: '1', transform: 'none' } },
+        marquee: { from: { transform: 'translateX(0)' }, to: { transform: 'translateX(-50%)' } },
+        floaty: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-8px)' } },
+        dash: { to: { strokeDashoffset: '0' } },
+        ping2: { '0%': { transform: 'scale(1)', opacity: '.7' }, '100%': { transform: 'scale(2.4)', opacity: '0' } },
+      },
+      animation: {
+        'fade-in': 'fade-in .2s ease-out',
+        marquee: 'marquee 45s linear infinite',
+        floaty: 'floaty 6s ease-in-out infinite',
+        ping2: 'ping2 1.8s cubic-bezier(0,0,.2,1) infinite',
+      },
       // Headings: Plus Jakarta Sans, falling back to the body font.
       fontFamily: {
         display: [

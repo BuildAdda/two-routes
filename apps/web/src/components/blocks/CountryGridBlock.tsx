@@ -19,8 +19,8 @@ export function CountryGridBlock({ block, ctx, meta }: BlockProps<BlockOf<'count
       <ul className="mt-8 grid grid-cols-2 gap-2 sm:gap-3 md:grid-cols-3 lg:grid-cols-4">
         {list.map((d) => (
           <li key={d.code}>
-            <Link href={`/ship-to/${lower(d.code)}`} className="flex min-h-[56px] items-center gap-3 rounded-xl border border-line bg-white px-3 py-3 transition hover:border-teal sm:px-4">
-              <span className="hidden h-9 w-9 shrink-0 items-center justify-center rounded-full bg-navy-50 text-sm font-bold text-navy xs:inline-flex" aria-hidden="true">
+            <Link href={`/ship-to/${lower(d.code)}`} className="group flex min-h-[64px] items-center gap-3 rounded-2xl border border-line bg-white px-3 py-3 transition duration-300 hover:-translate-y-0.5 hover:border-teal-100 hover:shadow-soft sm:px-4">
+              <span className="hidden h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-teal-50 to-orange-50 text-sm font-bold text-teal ring-1 ring-teal-100 transition group-hover:from-teal group-hover:to-teal-500 group-hover:text-white xs:inline-flex" aria-hidden="true">
                 {d.code}
               </span>
               <span className="min-w-0">

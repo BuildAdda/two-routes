@@ -37,7 +37,8 @@ export function Logo({
             width={Math.round(h * ratio)}
             height={h}
             priority={priority}
-            className="h-9 w-auto max-w-[180px] object-contain"
+            style={{ width: 'auto' }}
+            className="h-9 max-w-[180px] object-contain"
           />
           <LogoSlot />
         </span>

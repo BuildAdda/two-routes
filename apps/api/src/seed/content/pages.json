@@ -32,7 +32,7 @@
         "eyebrow": "How it works",
         "heading": "From an Indian store to your door in 4 steps",
         "intro": "No Indian bank account or local friend needed. We do the receiving, packing and paperwork for you.",
-        "layout": "grid",
+        "layout": "journey",
         "items": [
           {
             "title": "Sign up free",
@@ -314,7 +314,9 @@
         "id": "faqs",
         "type": "faqList",
         "heading": "Questions? We have answers",
-        "categories": [],
+        "categories": [
+          "Getting started"
+        ],
         "limit": 6,
         "searchable": false,
         "faqSchema": true

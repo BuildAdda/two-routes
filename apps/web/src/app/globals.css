@@ -133,35 +133,74 @@
   }
 
   .section {
-    @apply py-12 sm:py-16 lg:py-20;
+    @apply py-16 sm:py-20 lg:py-28;
   }
-  /* Minimalism (UI Style Guide v2.2): light display headings, small uppercase labels, hairlines. */
+  /* v2: eyebrow is a quiet small-caps label (no pill), so the section heading carries the weight.
+     Festival themes still recolour it (themes.css). */
   .eyebrow {
-    @apply text-xs font-semibold uppercase tracking-[0.16em] text-teal;
+    @apply text-xs font-semibold uppercase tracking-[0.14em] text-teal;
   }
-  /* Fluid type: Display 40 / H1 32 Light on desktop, 28 px on a 360 px phone. */
+  /* v2 fluid type: large, elegant semibold display headings (desktop 58 / 42 px, phone 32 / 28 px). */
   .h1-fluid {
-    font-size: clamp(1.75rem, 1.3rem + 2vw, 2.75rem);
-    @apply font-light leading-[1.15] tracking-tight;
+    font-size: clamp(2rem, 1.4rem + 2.8vw, 3.625rem);
+    @apply font-semibold leading-[1.05] tracking-[-0.03em];
   }
   .h2-fluid {
-    font-size: clamp(1.5rem, 1.25rem + 1.1vw, 2rem);
-    @apply font-light leading-tight tracking-tight;
+    font-size: clamp(1.75rem, 1.35rem + 1.7vw, 2.625rem);
+    @apply font-semibold leading-[1.1] tracking-[-0.025em];
   }
   .lead-fluid {
     font-size: clamp(1rem, 0.95rem + 0.35vw, 1.1875rem);
     @apply leading-relaxed;
   }
-  /* One black pill = the main action; everything else is an outline pill or an underlined text link. */
+  /* Gradient headline accent: <span class="text-gradient">. */
+  .text-gradient {
+    @apply bg-gradient-to-r from-teal via-teal-500 to-orange bg-clip-text text-transparent;
+  }
+  /* v2 buttons: teal gradient pill (main action), ink pill (secondary main), outline pill. */
   .btn {
     @apply inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full px-6 py-2.5 text-base font-semibold transition duration-200 focus-visible:ring-4;
   }
-  .btn-accent,
+  .btn-accent {
+    @apply bg-gradient-to-r from-teal to-teal-500 text-white shadow-glow hover:-translate-y-0.5 hover:shadow-[0_14px_44px_-10px_rgba(20,184,166,.75)];
+  }
   .btn-primary {
-    @apply bg-navy text-white hover:bg-navy-600;
+    @apply bg-navy text-white hover:-translate-y-0.5 hover:bg-navy-600;
   }
   .btn-outline {
     @apply border border-line bg-white text-navy hover:border-navy;
+  }
+  /* Card that lifts on hover. */
+  .card-lift {
+    @apply transition duration-300 hover:-translate-y-1 hover:shadow-soft;
+  }
+  /* Light section background: white with soft teal / amber light and a faint grid feel. */
+  .bg-mesh-light {
+    background-color: #ffffff;
+    background-image:
+      radial-gradient(55% 45% at 8% 0%, rgba(204, 251, 241, 0.55), transparent 70%),
+      radial-gradient(45% 40% at 100% 100%, rgba(254, 243, 199, 0.5), transparent 70%);
+  }
+  /* Dark section backgrounds (no longer used by the v2 white theme; kept for CMS 'dark' heroes). */
+  .bg-mesh-dark {
+    background-color: #06141b;
+    background-image:
+      radial-gradient(60% 50% at 15% 0%, rgba(20, 184, 166, 0.28), transparent 70%),
+      radial-gradient(45% 45% at 100% 100%, rgba(245, 158, 11, 0.14), transparent 70%);
+  }
+  .bg-grid-dark {
+    background-image:
+      linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 80% 70% at 50% 40%, #000 30%, transparent 100%);
+  }
+  .bg-grid-light {
+    background-image:
+      linear-gradient(rgba(17, 24, 39, 0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(17, 24, 39, 0.05) 1px, transparent 1px);
+    background-size: 44px 44px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 25%, transparent 100%);
   }
   .btn-outline-light {
     @apply border border-white/40 text-white hover:bg-white/10;
@@ -178,6 +217,15 @@
 /* Floating chat button: always above the cookie bar, account bottom bar and page action bars. */
 .chat-fab {
   bottom: calc(1rem + var(--cookie-h) + env(safe-area-inset-bottom));
+  transition: opacity 200ms ease, transform 200ms ease, visibility 200ms;
+}
+/* Phones/tablets: hidden while the hero (and its buttons) fill the screen. */
+@media (max-width: 1023px) {
+  .chat-fab[data-behind-hero] {
+    opacity: 0;
+    visibility: hidden;
+    transform: scale(0.8);
+  }
 }
 .chat-fab[data-raised] {
   bottom: calc(4.75rem + var(--cookie-h) + env(safe-area-inset-bottom));
@@ -198,10 +246,43 @@ body[data-actionbar] .chat-fab {
 /* On a dark block the main button turns white so it still stands out.
    Attribute selectors on purpose: a ".bg-navy" class selector makes Tailwind treat this rule as part of the
    bg-navy utility, and then "@apply bg-navy" in .btn-accent becomes a circular dependency. */
-:where([class~='bg-navy'], [class~='bg-navy-900']) :is(.btn-accent, .btn-primary) {
+:where([class~='bg-navy'], [class~='bg-navy-900']) :is(.btn-primary) {
   background-color: #ffffff;
   color: theme('colors.navy.DEFAULT');
 }
-:where([class~='bg-navy'], [class~='bg-navy-900']) :is(.btn-accent, .btn-primary):hover {
+:where([class~='bg-navy'], [class~='bg-navy-900']) :is(.btn-primary):hover {
   background-color: theme('colors.navy.50');
+}
+
+/* v2: the dark rule above also applies on the new midnight backgrounds. */
+:where([class~='bg-midnight'], [class~='bg-mesh-dark']) .btn-primary {
+  background-color: #ffffff;
+  color: theme('colors.navy.DEFAULT');
+}
+
+/* v2 scroll reveal: see components/ScrollReveal.tsx (Web Animations API, no CSS needed). */
+
+/* Journey 3D scene (components/blocks/JourneySteps.tsx). */
+@keyframes jr-hop {
+  0% { transform: translateZ(0); }
+  18%, 82% { transform: translateZ(90px); }
+  100% { transform: translateZ(0); }
+}
+@keyframes jr-plane {
+  0% { transform: translateZ(40px) scale3d(0.001, 0.001, 0.001); }
+  15%, 85% { transform: translateZ(160px) scale3d(1, 1, 1); }
+  100% { transform: translateZ(220px) scale3d(0.001, 0.001, 0.001); }
+}
+@keyframes jr-scan {
+  from { transform: translate3d(206px, 262px, 0) rotateY(-90deg); }
+  to { transform: translate3d(318px, 262px, 0) rotateY(-90deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .jr *, .jr *::before { transition: none !important; animation: none !important; }
+}
+
+@keyframes hero-progress {
+  to {
+    width: 100%;
+  }
 }

@@ -91,7 +91,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   return (
     <>
       <PageHero title={post.title} crumbs={[{ name: 'Blog', path: '/blog' }, { name: post.title, path: `/blog/${post.slug}` }]}>
-        <p className="mt-3 text-sm text-ink-mute">
+        <p className="mt-4 text-sm text-ink-mute">
           {post.category}
           {published && (
             <>

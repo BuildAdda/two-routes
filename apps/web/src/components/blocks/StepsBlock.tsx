@@ -3,11 +3,50 @@ import { cn } from '@tworoutes/ui';
 import { SITE_URL } from '@/lib/site';
 import { CmsImage } from '../CmsImage';
 import { JsonLd } from '../JsonLd';
+import { JourneySteps } from './JourneySteps';
 import { CtaLink, Section, SectionHeading, headingId, type BlockProps } from './shared';
 
 export function StepsBlock({ block, ctx, meta }: BlockProps<BlockOf<'steps'>>) {
   const hid = headingId(block.id);
   const items = block.items ?? [];
+  const howTo =
+    block.howToSchema && items.length > 0 ? (
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'HowTo',
+          name: block.heading,
+          description: block.intro,
+          step: items.map((s, i) => ({
+            '@type': 'HowToStep',
+            position: i + 1,
+            name: s.title,
+            text: s.text,
+            ...(s.image?.url ? { image: s.image.url } : {}),
+            url: `${SITE_URL}${ctx.path}#${block.anchor ?? hid}`,
+          })),
+        }}
+      />
+    ) : null;
+
+  if (block.layout === 'journey') {
+    // Full-width dark band; no overflow-hidden here or the sticky scene stops sticking.
+    return (
+      <section id={block.anchor} data-block={block.id} aria-labelledby={hid} className="relative scroll-mt-24 bg-mesh-light text-ink">
+        <div className="container relative pt-16 sm:pt-24">
+          <SectionHeading id={hid} eyebrow={block.eyebrow} heading={block.heading} intro={block.intro} as={meta.isH1 ? 'h1' : 'h2'} />
+        </div>
+        <JourneySteps items={items} />
+        {block.cta && (
+          <div className="container relative pb-16 sm:pb-24">
+            <CtaLink cta={block.cta} variant="accent" />
+          </div>
+        )}
+        {howTo}
+      </section>
+    );
+  }
+
   return (
     <Section id={block.id} anchor={block.anchor} labelledBy={hid}>
       <SectionHeading id={hid} eyebrow={block.eyebrow} heading={block.heading} intro={block.intro} as={meta.isH1 ? 'h1' : 'h2'} />
@@ -58,24 +97,7 @@ export function StepsBlock({ block, ctx, meta }: BlockProps<BlockOf<'steps'>>) {
           <CtaLink cta={block.cta} variant="accent" />
         </div>
       )}
-      {block.howToSchema && items.length > 0 && (
-        <JsonLd
-          data={{
-            '@context': 'https://schema.org',
-            '@type': 'HowTo',
-            name: block.heading,
-            description: block.intro,
-            step: items.map((s, i) => ({
-              '@type': 'HowToStep',
-              position: i + 1,
-              name: s.title,
-              text: s.text,
-              ...(s.image?.url ? { image: s.image.url } : {}),
-              url: `${SITE_URL}${ctx.path}#${block.anchor ?? hid}`,
-            })),
-          }}
-        />
-      )}
+      {howTo}
     </Section>
   );
 }
